@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-13T06:18:55.561699+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "lush green nature tones for landscapes",
-      "preset_name": "Verdant Glow",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "",
-      "photo_message_id": 1192,
-      "document_message_id": 1193
-    },
-    {
       "timestamp": "2026-09-13T11:14:21.056896+00:00",
       "content_type": "ai_image_prompt",
       "theme": "cozy winter close-up with oversized white faux-fur hood",
@@ -3171,6 +3158,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Photorealistic street style editorial: a model stands on a neon-lit city sidewalk, rain-slick asphalt reflecting puddles of chrome and graffiti. Capture with a 50mm prime lens, shallow depth of field, f/1.8 aperture, cinematic golden hour backlight filtering through skyscraper windows, adding a warm rim glow. Composition: rule of thirds, model slightly off-center, dynamic angle from slightly below, giving an elevated perspective. Include high contrast shadows, subtle motion blur on passing cyclists. 4:5 aspect ratio, HDR rendering, ultra-detailed textures of denim, leather jacket, and reflective sunglasses. Emphasize texture detail, crisp edges, and realistic lighting for a high-fashion urban vibe.",
       "status": "published",
       "message_id": 1661
+    },
+    {
+      "timestamp": "2026-11-28T18:45:24.582462+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "modern high-fashion magazine cover",
+      "title": "Runway Reverie ✨",
+      "ai_prompt": "Runway Reverie ✨\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. A striking self-portrait captured in ultra‑high resolution, styled as a front cover of a luxury fashion magazine. Use a 35 mm prime lens feel, shallow depth‑of‑field with dreamy bokeh, cinematic backlit studio lighting",
+      "status": "published",
+      "message_id": 1662
     }
   ],
   "style_counts": {
@@ -3194,22 +3190,6 @@
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-05T23:52:46.185912+00:00",
-      "member_count": 2902,
-      "total_posts_recorded": 298,
-      "content_type_counts": {
-        "ai_image_prompt": 110,
-        "lightroom": 117,
-        "ai_news": 64
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 35,
-        "before_after": 43,
-        "experimental_trend": 16,
-        "quick_tip": 26
-      }
-    },
     {
       "timestamp": "2026-11-06T13:50:10.076671+00:00",
       "member_count": 2903,
@@ -4633,6 +4613,22 @@
         "experimental_trend": 20,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-11-28T18:45:24.808391+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 146,
+        "lightroom": 148,
+        "ai_news": 84
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 55,
+        "experimental_trend": 20,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4648,7 +4644,7 @@
     "Studio Ghibli anime version of the person": 4,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
     "rockstar stage performance dramatic lights": 5,
-    "modern high-fashion magazine cover": 4,
+    "modern high-fashion magazine cover": 5,
     "half-face extreme close-up with hard flash and film grain": 4,
     "black and white film noir detective": 5,
     "street style urban fashion editorial": 5,
@@ -4760,7 +4756,7 @@
     "https://huggingface.co/blog/video-trainium3"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 145,
+    "ai_image_prompt": 146,
     "lightroom": 148,
     "ai_news": 84
   }
