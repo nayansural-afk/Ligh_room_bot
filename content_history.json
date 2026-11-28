@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-13T11:14:21.056896+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "cozy winter close-up with oversized white faux-fur hood",
-      "title": "Frosted Comfort ❄️",
-      "ai_prompt": "Frosted Comfort ❄️\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture a photorealistic close-up of a winter scene with an oversized white faux-fur hood draped over the shoulders. Use soft, diffused golden hour light to create a warm, cozy glow, with gentle rim lighting highlighting the fur's texture. The camera is angled slightly",
-      "status": "published",
-      "message_id": 1194
-    },
-    {
       "timestamp": "2026-09-13T15:03:19.834321+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3167,6 +3158,19 @@
       "ai_prompt": "Runway Reverie ✨\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. A striking self-portrait captured in ultra‑high resolution, styled as a front cover of a luxury fashion magazine. Use a 35 mm prime lens feel, shallow depth‑of‑field with dreamy bokeh, cinematic backlit studio lighting",
       "status": "published",
       "message_id": 1662
+    },
+    {
+      "timestamp": "2026-11-28T21:56:47.723086+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "dramatic black and white with heavy contrast",
+      "preset_name": "Golden Fade",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1663,
+      "document_message_id": 1664
     }
   ],
   "style_counts": {
@@ -3179,33 +3183,17 @@
     "cool blue hour cityscape": 11,
     "analog film look with controlled grain and fade": 11,
     "lush green nature tones for landscapes": 11,
-    "dramatic black and white with heavy contrast": 13,
+    "dramatic black and white with heavy contrast": 14,
     "moody forest with teal shadows": 13,
     "warm cinematic with high contrast": 14
   },
   "pillar_counts": {
     "preset_of_the_day": 43,
-    "before_after": 55,
+    "before_after": 56,
     "experimental_trend": 20,
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-06T13:50:10.076671+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 299,
-      "content_type_counts": {
-        "ai_image_prompt": 110,
-        "lightroom": 118,
-        "ai_news": 64
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 43,
-        "experimental_trend": 16,
-        "quick_tip": 26
-      }
-    },
     {
       "timestamp": "2026-11-06T17:52:08.964175+00:00",
       "member_count": 2903,
@@ -4629,6 +4617,22 @@
         "experimental_trend": 20,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-11-28T21:56:47.938637+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 146,
+        "lightroom": 149,
+        "ai_news": 84
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 56,
+        "experimental_trend": 20,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4757,7 +4761,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 146,
-    "lightroom": 148,
+    "lightroom": 149,
     "ai_news": 84
   }
 }
