@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-13T19:02:12.189956+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "astronaut space suit helmet open",
-      "title": "Astronaut Space Suit Helmet Open",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, astronaut space suit helmet open, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1197
-    },
-    {
       "timestamp": "2026-09-14T06:17:05.829103+00:00",
       "content_type": "ai_image_prompt",
       "theme": "vampire gothic elegance candlelight",
@@ -3167,13 +3158,26 @@
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "status": "published",
       "message_id": 1665
+    },
+    {
+      "timestamp": "2026-11-29T15:12:14.680034+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "high-key fashion with soft contrast",
+      "preset_name": "Teal Mood",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1666,
+      "document_message_id": 1667
     }
   ],
   "style_counts": {
     "bright minimal with neutral tones": 11,
     "soft pastel tones for portraits": 11,
     "golden hour sunset with rich saturation": 12,
-    "high-key fashion with soft contrast": 14,
+    "high-key fashion with soft contrast": 15,
     "vintage polaroid faded look": 13,
     "dark street style with subtle green tint": 15,
     "cool blue hour cityscape": 11,
@@ -3185,27 +3189,11 @@
   },
   "pillar_counts": {
     "preset_of_the_day": 43,
-    "before_after": 56,
+    "before_after": 57,
     "experimental_trend": 20,
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-06T20:38:56.899369+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 110,
-        "lightroom": 118,
-        "ai_news": 66
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 43,
-        "experimental_trend": 16,
-        "quick_tip": 26
-      }
-    },
     {
       "timestamp": "2026-11-06T23:34:59.596608+00:00",
       "member_count": 2903,
@@ -4629,6 +4617,22 @@
         "experimental_trend": 20,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-11-29T15:12:14.879344+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 146,
+        "lightroom": 150,
+        "ai_news": 85
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 57,
+        "experimental_trend": 20,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4758,7 +4762,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 146,
-    "lightroom": 149,
+    "lightroom": 150,
     "ai_news": 85
   }
 }
