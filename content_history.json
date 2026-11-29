@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-13T15:03:19.834321+00:00",
-      "content_type": "lightroom",
-      "pillar": "preset_of_the_day",
-      "style": "vintage polaroid faded look",
-      "preset_name": "Amber Drift",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1195,
-      "document_message_id": 1196
-    },
-    {
       "timestamp": "2026-09-13T19:02:12.189956+00:00",
       "content_type": "ai_image_prompt",
       "theme": "astronaut space suit helmet open",
@@ -3171,6 +3158,15 @@
       "tip": null,
       "photo_message_id": 1663,
       "document_message_id": 1664
+    },
+    {
+      "timestamp": "2026-11-29T00:08:26.509372+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "status": "published",
+      "message_id": 1665
     }
   ],
   "style_counts": {
@@ -3194,22 +3190,6 @@
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-06T17:52:08.964175+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 110,
-        "lightroom": 118,
-        "ai_news": 65
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 43,
-        "experimental_trend": 16,
-        "quick_tip": 26
-      }
-    },
     {
       "timestamp": "2026-11-06T20:38:56.899369+00:00",
       "member_count": 2903,
@@ -4633,6 +4613,22 @@
         "experimental_trend": 20,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-11-29T00:08:26.659249+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 146,
+        "lightroom": 149,
+        "ai_news": 85
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 56,
+        "experimental_trend": 20,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4641,7 +4637,7 @@
     "80s retro film look candid": 6,
     "royal Victorian era formal portrait": 4,
     "astronaut space suit helmet open": 6,
-    "TechCrunch AI": 43,
+    "TechCrunch AI": 44,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 6,
     "The Verge AI": 26,
@@ -4757,11 +4753,12 @@
     "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
     "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
     "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "https://huggingface.co/blog/video-trainium3"
+    "https://huggingface.co/blog/video-trainium3",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 146,
     "lightroom": 149,
-    "ai_news": 84
+    "ai_news": 85
   }
 }
