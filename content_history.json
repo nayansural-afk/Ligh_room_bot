@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-14T11:16:12.550520+00:00",
-      "content_type": "ai_news",
-      "theme": "The Verge AI",
-      "title": "🤖 Trump & Johnson say AI hype is overblown",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/994441/trump-mike-johnson-ai-industry-overreacting",
-      "status": "published",
-      "message_id": 1199
-    },
-    {
       "timestamp": "2026-09-14T15:06:10.911706+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3171,6 +3162,19 @@
       "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "status": "published",
       "message_id": 1668
+    },
+    {
+      "timestamp": "2026-11-29T21:58:10.281918+00:00",
+      "content_type": "lightroom",
+      "pillar": "experimental_trend",
+      "style": "vintage polaroid faded look",
+      "preset_name": "Polaroid Fade",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1669,
+      "document_message_id": 1670
     }
   ],
   "style_counts": {
@@ -3178,7 +3182,7 @@
     "soft pastel tones for portraits": 11,
     "golden hour sunset with rich saturation": 12,
     "high-key fashion with soft contrast": 15,
-    "vintage polaroid faded look": 13,
+    "vintage polaroid faded look": 14,
     "dark street style with subtle green tint": 15,
     "cool blue hour cityscape": 11,
     "analog film look with controlled grain and fade": 11,
@@ -3190,26 +3194,10 @@
   "pillar_counts": {
     "preset_of_the_day": 43,
     "before_after": 57,
-    "experimental_trend": 20,
+    "experimental_trend": 21,
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-07T12:34:23.557002+00:00",
-      "member_count": 2906,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 111,
-        "lightroom": 119,
-        "ai_news": 66
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 43,
-        "experimental_trend": 16,
-        "quick_tip": 27
-      }
-    },
     {
       "timestamp": "2026-11-07T16:47:12.349262+00:00",
       "member_count": 2906,
@@ -4633,6 +4621,22 @@
         "experimental_trend": 20,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-11-29T21:58:10.417029+00:00",
+      "member_count": 2903,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 146,
+        "lightroom": 151,
+        "ai_news": 86
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 57,
+        "experimental_trend": 21,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4763,7 +4767,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 146,
-    "lightroom": 150,
+    "lightroom": 151,
     "ai_news": 86
   }
 }
