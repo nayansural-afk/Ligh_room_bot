@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-14T06:17:05.829103+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "vampire gothic elegance candlelight",
-      "title": "Midnight Velvet 💀",
-      "ai_prompt": "Midnight Velvet 💀\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Photorealistic, hyper‑detailed portrait of a vampire in gothic elegance, illuminated by warm amber candlelight. Soft, diffused glow casts deep shadows across a velvet dark backdrop, highlighting pale skin and crimson accents. Capture with a 50mm f/1.4 lens, shallow depth of field, subtle bokeh, and a slight tilt‑shift to",
-      "status": "published",
-      "message_id": 1198
-    },
-    {
       "timestamp": "2026-09-14T11:16:12.550520+00:00",
       "content_type": "ai_news",
       "theme": "The Verge AI",
@@ -3171,6 +3162,15 @@
       "tip": null,
       "photo_message_id": 1666,
       "document_message_id": 1667
+    },
+    {
+      "timestamp": "2026-11-29T19:05:00.805543+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🚀 Rocket Shuts Down After Funding Fallout",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "status": "published",
+      "message_id": 1668
     }
   ],
   "style_counts": {
@@ -3194,22 +3194,6 @@
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-06T23:34:59.596608+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 111,
-        "lightroom": 118,
-        "ai_news": 66
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 43,
-        "experimental_trend": 16,
-        "quick_tip": 26
-      }
-    },
     {
       "timestamp": "2026-11-07T12:34:23.557002+00:00",
       "member_count": 2906,
@@ -4633,6 +4617,22 @@
         "experimental_trend": 20,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:05:00.960945+00:00",
+      "member_count": 2903,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 146,
+        "lightroom": 150,
+        "ai_news": 86
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 57,
+        "experimental_trend": 20,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4641,7 +4641,7 @@
     "80s retro film look candid": 6,
     "royal Victorian era formal portrait": 4,
     "astronaut space suit helmet open": 6,
-    "TechCrunch AI": 44,
+    "TechCrunch AI": 45,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 6,
     "The Verge AI": 26,
@@ -4758,11 +4758,12 @@
     "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
     "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
     "https://huggingface.co/blog/video-trainium3",
-    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 146,
     "lightroom": 150,
-    "ai_news": 85
+    "ai_news": 86
   }
 }
