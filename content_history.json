@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-14T15:06:10.911706+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "dramatic black and white with heavy contrast",
-      "preset_name": "Film Dust",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "",
-      "photo_message_id": 1200,
-      "document_message_id": 1201
-    },
-    {
       "timestamp": "2026-09-15T06:15:48.831219+00:00",
       "content_type": "ai_news",
       "theme": "TechCrunch AI",
@@ -3175,6 +3162,19 @@
       "tip": null,
       "photo_message_id": 1669,
       "document_message_id": 1670
+    },
+    {
+      "timestamp": "2026-11-30T00:56:45.080888+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "analog film look with controlled grain and fade",
+      "preset_name": "Teal Mood",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1671,
+      "document_message_id": 1672
     }
   ],
   "style_counts": {
@@ -3185,7 +3185,7 @@
     "vintage polaroid faded look": 14,
     "dark street style with subtle green tint": 15,
     "cool blue hour cityscape": 11,
-    "analog film look with controlled grain and fade": 11,
+    "analog film look with controlled grain and fade": 12,
     "lush green nature tones for landscapes": 11,
     "dramatic black and white with heavy contrast": 14,
     "moody forest with teal shadows": 13,
@@ -3193,27 +3193,11 @@
   },
   "pillar_counts": {
     "preset_of_the_day": 43,
-    "before_after": 57,
+    "before_after": 58,
     "experimental_trend": 21,
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-07T16:47:12.349262+00:00",
-      "member_count": 2906,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 112,
-        "lightroom": 119,
-        "ai_news": 66
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 43,
-        "experimental_trend": 16,
-        "quick_tip": 27
-      }
-    },
     {
       "timestamp": "2026-11-07T19:11:19.169338+00:00",
       "member_count": 2906,
@@ -4637,6 +4621,22 @@
         "experimental_trend": 21,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-11-30T00:56:45.222765+00:00",
+      "member_count": 2903,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 146,
+        "lightroom": 152,
+        "ai_news": 86
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 58,
+        "experimental_trend": 21,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4767,7 +4767,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 146,
-    "lightroom": 151,
+    "lightroom": 152,
     "ai_news": 86
   }
 }
