@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-15T15:03:55.225644+00:00",
-      "content_type": "ai_news",
-      "theme": "TechCrunch AI",
-      "title": "🚀 Scale Your Startup: TechCrunch Disrupt 2026",
-      "link": "https://techcrunch.com/2026/09/15/discover-how-to-take-your-startup-from-prototype-to-production-at-techcrunch-disrupt-2026/",
-      "status": "published",
-      "message_id": 1206
-    },
-    {
       "timestamp": "2026-09-15T19:02:25.720143+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3171,6 +3162,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic cyberpunk cityscape at night, with towering neon-lit skyscrapers, reflective wet streets, and holographic billboards. The subject stands on a rain-soaked rooftop, bathed in electric pink and blue neon glows, with a subtle lens flare from distant streetlights. Use a shallow depth of field, 35mm lens effect, with a slight fisheye distortion to emphasize the verticality of the skyline. Compose the portrait in a 4:5 aspect ratio, placing the subject slightly off-center, with the city lights forming a dramatic background. Add soft motion blur to passing drones and a subtle chromatic aberration for a high-tech edge. Capture the mood in a cinematic, hyper-detailed style, 8K resolution, with HDR lighting and realistic reflections on the wet pavement.",
       "status": "published",
       "message_id": 1674
+    },
+    {
+      "timestamp": "2026-12-01T05:18:09.651890+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "royal Victorian era formal portrait",
+      "title": "Victorian Crown ✨",
+      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic royal Victorian formal portrait with a velvet draped backdrop, warm amber chiaroscuro lighting from a 50mm portrait lens, subtle rim light on the shoulders. Center the subject in a 3:4 aspect ratio, slight tilt of head, soft focus on hair, crisp detail on lace collar and jeweled brooch. Use a 50mm f/1.4 simulation to create a shallow depth of field, bokeh in the background. Capture the regal posture, slight smile, and polished hair, ensuring the image feels like a 19th‑century studio masterpiece.",
+      "status": "published",
+      "message_id": 1675
     }
   ],
   "style_counts": {
@@ -3194,22 +3194,6 @@
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-08T12:51:52.201566+00:00",
-      "member_count": 2904,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 113,
-        "lightroom": 121,
-        "ai_news": 66
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 44,
-        "experimental_trend": 17,
-        "quick_tip": 27
-      }
-    },
     {
       "timestamp": "2026-11-08T16:58:33.464454+00:00",
       "member_count": 2901,
@@ -4633,13 +4617,29 @@
         "experimental_trend": 21,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-12-01T05:18:09.779762+00:00",
+      "member_count": 2904,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 149,
+        "lightroom": 152,
+        "ai_news": 86
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 58,
+        "experimental_trend": 21,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
     "image generation model upgrade": 1,
     "futuristic android soft neon": 3,
     "80s retro film look candid": 6,
-    "royal Victorian era formal portrait": 4,
+    "royal Victorian era formal portrait": 5,
     "astronaut space suit helmet open": 6,
     "TechCrunch AI": 45,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
@@ -4762,7 +4762,7 @@
     "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 148,
+    "ai_image_prompt": 149,
     "lightroom": 152,
     "ai_news": 86
   }
