@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-15T19:02:25.720143+00:00",
-      "content_type": "lightroom",
-      "pillar": "preset_of_the_day",
-      "style": "high-key fashion with soft contrast",
-      "preset_name": "Street Ember",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1207,
-      "document_message_id": 1208
-    },
-    {
       "timestamp": "2026-09-16T06:15:26.840919+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3171,6 +3158,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic royal Victorian formal portrait with a velvet draped backdrop, warm amber chiaroscuro lighting from a 50mm portrait lens, subtle rim light on the shoulders. Center the subject in a 3:4 aspect ratio, slight tilt of head, soft focus on hair, crisp detail on lace collar and jeweled brooch. Use a 50mm f/1.4 simulation to create a shallow depth of field, bokeh in the background. Capture the regal posture, slight smile, and polished hair, ensuring the image feels like a 19th‑century studio masterpiece.",
       "status": "published",
       "message_id": 1675
+    },
+    {
+      "timestamp": "2026-12-01T08:46:37.443678+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "steampunk inventor workshop",
+      "title": "Inventor's Gears 🎩",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, steampunk inventor workshop, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1676
     }
   ],
   "style_counts": {
@@ -3194,22 +3190,6 @@
     "quick_tip": 33
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-08T16:58:33.464454+00:00",
-      "member_count": 2901,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 114,
-        "lightroom": 121,
-        "ai_news": 66
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 44,
-        "experimental_trend": 17,
-        "quick_tip": 27
-      }
-    },
     {
       "timestamp": "2026-11-08T19:14:06.290384+00:00",
       "member_count": 2899,
@@ -4633,6 +4613,22 @@
         "experimental_trend": 21,
         "quick_tip": 33
       }
+    },
+    {
+      "timestamp": "2026-12-01T08:46:37.628248+00:00",
+      "member_count": 2903,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 150,
+        "lightroom": 152,
+        "ai_news": 86
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 58,
+        "experimental_trend": 21,
+        "quick_tip": 33
+      }
     }
   ],
   "theme_counts": {
@@ -4669,7 +4665,7 @@
     "MIT Tech Review AI": 5,
     "samurai warrior traditional armor": 6,
     "tropical vacation candid smartphone photo": 7,
-    "steampunk inventor workshop": 3,
+    "steampunk inventor workshop": 4,
     "fantasy mage glowing magic portrait": 3,
     "oil painting classical museum portrait style": 4
   },
@@ -4762,7 +4758,7 @@
     "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 149,
+    "ai_image_prompt": 150,
     "lightroom": 152,
     "ai_news": 86
   }
