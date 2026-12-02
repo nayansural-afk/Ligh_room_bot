@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-16T19:02:36.970671+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "golden hour beach portrait soft rim light",
-      "title": "Golden Hour Beach Portrait Soft Rim Light",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, golden hour beach portrait soft rim light, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1219
-    },
-    {
       "timestamp": "2026-09-17T06:15:29.440352+00:00",
       "content_type": "ai_image_prompt",
       "theme": "black and white film noir detective",
@@ -3171,6 +3162,15 @@
       "tip": null,
       "photo_message_id": 1680,
       "document_message_id": 1681
+    },
+    {
+      "timestamp": "2026-12-02T15:21:15.662671+00:00",
+      "content_type": "ai_news",
+      "theme": "Hugging Face",
+      "title": "🤖 EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "status": "published",
+      "message_id": 1682
     }
   ],
   "style_counts": {
@@ -3194,22 +3194,6 @@
     "quick_tip": 34
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-09T21:21:52.959588+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 116,
-        "lightroom": 121,
-        "ai_news": 68
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 44,
-        "experimental_trend": 17,
-        "quick_tip": 27
-      }
-    },
     {
       "timestamp": "2026-11-09T23:38:24.114765+00:00",
       "member_count": 2901,
@@ -4633,6 +4617,22 @@
         "experimental_trend": 21,
         "quick_tip": 34
       }
+    },
+    {
+      "timestamp": "2026-12-02T15:21:15.857777+00:00",
+      "member_count": 2898,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 151,
+        "lightroom": 154,
+        "ai_news": 87
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 59,
+        "experimental_trend": 21,
+        "quick_tip": 34
+      }
     }
   ],
   "theme_counts": {
@@ -4663,7 +4663,7 @@
     "golden hour beach portrait soft rim light": 6,
     "wild west cowboy desert sunset": 6,
     "playful bubblegum bubble shot with crimson backdrop and flash": 5,
-    "Hugging Face": 6,
+    "Hugging Face": 7,
     "Disney Pixar 3D stylized character": 6,
     "medieval knight armor photorealistic portrait": 2,
     "MIT Tech Review AI": 5,
@@ -4759,11 +4759,12 @@
     "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
     "https://huggingface.co/blog/video-trainium3",
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
   ],
   "content_type_counts": {
     "ai_image_prompt": 151,
     "lightroom": 154,
-    "ai_news": 86
+    "ai_news": 87
   }
 }
