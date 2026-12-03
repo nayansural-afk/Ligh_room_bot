@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-17T11:15:31.269177+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "underwater mermaid / merman fantasy",
-      "title": "Underwater Mermaid / Merman Fantasy",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, underwater mermaid / merman fantasy, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1221
-    },
-    {
       "timestamp": "2026-09-17T15:04:00.329182+00:00",
       "content_type": "ai_image_prompt",
       "theme": "wild west cowboy desert sunset",
@@ -3171,10 +3162,23 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture a photorealistic, highly detailed street style urban fashion editorial shot in a bustling city alley at golden hour. Use a 50mm prime lens with f/1.4 to create a shallow depth of field, isolating the model against a softly blurred graffiti wall. The lighting is a warm rim light from a street lamp, accentuating the contours of the outfit and adding subtle backlighting for a cinematic glow. Compose the shot with the model centered, slightly tilted to the left, shoulders turned toward the camera, and a subtle low-angle to enhance height. Set the aspect ratio to 9:16 for a vertical, editorial feel.",
       "status": "published",
       "message_id": 1683
+    },
+    {
+      "timestamp": "2026-12-03T13:12:22.984727+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "bright minimal with neutral tones",
+      "preset_name": "Golden Fade",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1684,
+      "document_message_id": 1685
     }
   ],
   "style_counts": {
-    "bright minimal with neutral tones": 11,
+    "bright minimal with neutral tones": 12,
     "soft pastel tones for portraits": 11,
     "golden hour sunset with rich saturation": 12,
     "high-key fashion with soft contrast": 15,
@@ -3189,27 +3193,11 @@
   },
   "pillar_counts": {
     "preset_of_the_day": 43,
-    "before_after": 59,
+    "before_after": 60,
     "experimental_trend": 21,
     "quick_tip": 34
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-10T01:47:59.312654+00:00",
-      "member_count": 2901,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 116,
-        "lightroom": 122,
-        "ai_news": 69
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 44,
-        "experimental_trend": 17,
-        "quick_tip": 28
-      }
-    },
     {
       "timestamp": "2026-11-10T14:26:59.293902+00:00",
       "member_count": 2898,
@@ -4633,6 +4621,22 @@
         "experimental_trend": 21,
         "quick_tip": 34
       }
+    },
+    {
+      "timestamp": "2026-12-03T13:12:23.130839+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 152,
+        "lightroom": 155,
+        "ai_news": 87
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 60,
+        "experimental_trend": 21,
+        "quick_tip": 34
+      }
     }
   ],
   "theme_counts": {
@@ -4764,7 +4768,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 152,
-    "lightroom": 154,
+    "lightroom": 155,
     "ai_news": 87
   }
 }
