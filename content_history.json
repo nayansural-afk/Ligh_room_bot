@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-17T06:15:29.440352+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "black and white film noir detective",
-      "title": "Black And White Film Noir Detective",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, black and white film noir detective, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1220
-    },
-    {
       "timestamp": "2026-09-17T11:15:31.269177+00:00",
       "content_type": "ai_image_prompt",
       "theme": "underwater mermaid / merman fantasy",
@@ -3171,6 +3162,15 @@
       "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "status": "published",
       "message_id": 1682
+    },
+    {
+      "timestamp": "2026-12-03T06:25:03.259815+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "street style urban fashion editorial",
+      "title": "City Slicker 😎",
+      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture a photorealistic, highly detailed street style urban fashion editorial shot in a bustling city alley at golden hour. Use a 50mm prime lens with f/1.4 to create a shallow depth of field, isolating the model against a softly blurred graffiti wall. The lighting is a warm rim light from a street lamp, accentuating the contours of the outfit and adding subtle backlighting for a cinematic glow. Compose the shot with the model centered, slightly tilted to the left, shoulders turned toward the camera, and a subtle low-angle to enhance height. Set the aspect ratio to 9:16 for a vertical, editorial feel.",
+      "status": "published",
+      "message_id": 1683
     }
   ],
   "style_counts": {
@@ -3194,22 +3194,6 @@
     "quick_tip": 34
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-09T23:38:24.114765+00:00",
-      "member_count": 2901,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 116,
-        "lightroom": 121,
-        "ai_news": 69
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 44,
-        "experimental_trend": 17,
-        "quick_tip": 27
-      }
-    },
     {
       "timestamp": "2026-11-10T01:47:59.312654+00:00",
       "member_count": 2901,
@@ -4633,6 +4617,22 @@
         "experimental_trend": 21,
         "quick_tip": 34
       }
+    },
+    {
+      "timestamp": "2026-12-03T06:25:03.430419+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 152,
+        "lightroom": 154,
+        "ai_news": 87
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 43,
+        "before_after": 59,
+        "experimental_trend": 21,
+        "quick_tip": 34
+      }
     }
   ],
   "theme_counts": {
@@ -4651,7 +4651,7 @@
     "modern high-fashion magazine cover": 5,
     "half-face extreme close-up with hard flash and film grain": 4,
     "black and white film noir detective": 5,
-    "street style urban fashion editorial": 5,
+    "street style urban fashion editorial": 6,
     "1920s Hollywood glamour studio portrait": 5,
     "cyberpunk neon city night portrait": 6,
     "cozy winter close-up with oversized white faux-fur hood": 6,
@@ -4763,7 +4763,7 @@
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 151,
+    "ai_image_prompt": 152,
     "lightroom": 154,
     "ai_news": 87
   }
