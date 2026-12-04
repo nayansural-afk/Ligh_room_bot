@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-18T11:14:43.073734+00:00",
-      "content_type": "lightroom",
-      "pillar": "before_after",
-      "style": "analog film look with controlled grain and fade",
-      "preset_name": "Vintage Grain Fade",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1226,
-      "document_message_id": 1227
-    },
-    {
       "timestamp": "2026-09-18T15:03:27.721744+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3179,6 +3166,15 @@
       "tip": "",
       "photo_message_id": 1689,
       "document_message_id": 1690
+    },
+    {
+      "timestamp": "2026-12-04T22:14:43.065953+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "💻 TSMC Pumps $100B into Arizona Chip Plant",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "status": "published",
+      "message_id": 1691
     }
   ],
   "style_counts": {
@@ -3202,22 +3198,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-11T13:41:03.799714+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 118,
-        "lightroom": 124,
-        "ai_news": 70
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 45,
-        "experimental_trend": 18,
-        "quick_tip": 28
-      }
-    },
     {
       "timestamp": "2026-11-11T18:30:14.939833+00:00",
       "member_count": 2892,
@@ -4641,6 +4621,22 @@
         "experimental_trend": 21,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-04T22:14:43.276588+00:00",
+      "member_count": 2906,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 152,
+        "lightroom": 157,
+        "ai_news": 89
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 44,
+        "before_after": 60,
+        "experimental_trend": 21,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4649,7 +4645,7 @@
     "80s retro film look candid": 6,
     "royal Victorian era formal portrait": 5,
     "astronaut space suit helmet open": 6,
-    "TechCrunch AI": 46,
+    "TechCrunch AI": 47,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 6,
     "The Verge AI": 26,
@@ -4769,11 +4765,12 @@
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 152,
     "lightroom": 157,
-    "ai_news": 88
+    "ai_news": 89
   }
 }
