@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-18T19:03:28.444241+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "warm cinematic with high contrast",
-      "preset_name": "Warm Cinema Glow",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "",
-      "photo_message_id": 1230,
-      "document_message_id": 1231
-    },
-    {
       "timestamp": "2026-09-19T10:25:51.562521+00:00",
       "content_type": "ai_news",
       "theme": "TechCrunch AI",
@@ -3171,6 +3158,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Ultra-detailed photorealistic rendering of a high‑fashion magazine cover portrait. The subject is captured in a tight head‑and‑shoulders composition, centered, with dramatic cinematic lighting: soft rim lights and a subtle high‑contrast backlight that accentuates cheekbones and hair texture. 85 mm prime lens simulation with a shallow depth of field, background blurred to a muted pastel gradient to highlight the subject. The overall mood is sleek, sophisticated, and glamorous, with a touch of futuristic sheen on the skin. Use a 9:16 vertical aspect ratio, perfect for mobile display, with subtle gold foil accents in the title area and a clean minimalist layout that places the face in the foreground. Render at 8K resolution for crisp detail.",
       "status": "published",
       "message_id": 1692
+    },
+    {
+      "timestamp": "2026-12-05T15:16:52.214074+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "Studio Ghibli anime version of the person",
+      "title": "Studio Ghibli Anime Version Of The Person",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, Studio Ghibli anime version of the person, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1693
     }
   ],
   "style_counts": {
@@ -3194,22 +3190,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-11T21:39:06.184676+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 119,
-        "lightroom": 125,
-        "ai_news": 70
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 46,
-        "experimental_trend": 18,
-        "quick_tip": 28
-      }
-    },
     {
       "timestamp": "2026-11-12T01:07:51.738792+00:00",
       "member_count": 2892,
@@ -4633,6 +4613,22 @@
         "experimental_trend": 21,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-05T15:16:52.409333+00:00",
+      "member_count": 2907,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 154,
+        "lightroom": 157,
+        "ai_news": 89
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 44,
+        "before_after": 60,
+        "experimental_trend": 21,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4645,7 +4641,7 @@
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 6,
     "The Verge AI": 26,
-    "Studio Ghibli anime version of the person": 4,
+    "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
     "rockstar stage performance dramatic lights": 5,
     "modern high-fashion magazine cover": 6,
@@ -4765,7 +4761,7 @@
     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 153,
+    "ai_image_prompt": 154,
     "lightroom": 157,
     "ai_news": 89
   }
