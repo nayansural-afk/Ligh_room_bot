@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-19T10:25:51.562521+00:00",
-      "content_type": "ai_news",
-      "theme": "TechCrunch AI",
-      "title": "🤖 India forces caller-ID apps to feed spam reports to telcos",
-      "link": "https://techcrunch.com/2026/09/18/india-forces-caller-id-apps-to-feed-spam-reports-to-telcos/",
-      "status": "published",
-      "message_id": 1232
-    },
-    {
       "timestamp": "2026-09-19T14:16:35.746247+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3167,6 +3158,19 @@
       "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, Studio Ghibli anime version of the person, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
       "status": "published",
       "message_id": 1693
+    },
+    {
+      "timestamp": "2026-12-05T19:10:22.039860+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "moody forest with teal shadows",
+      "preset_name": "Amber Drift",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1694,
+      "document_message_id": 1695
     }
   ],
   "style_counts": {
@@ -3180,32 +3184,16 @@
     "analog film look with controlled grain and fade": 12,
     "lush green nature tones for landscapes": 11,
     "dramatic black and white with heavy contrast": 14,
-    "moody forest with teal shadows": 14,
+    "moody forest with teal shadows": 15,
     "warm cinematic with high contrast": 14
   },
   "pillar_counts": {
     "preset_of_the_day": 44,
-    "before_after": 60,
+    "before_after": 61,
     "experimental_trend": 21,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-12T01:07:51.738792+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 119,
-        "lightroom": 125,
-        "ai_news": 71
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 46,
-        "experimental_trend": 18,
-        "quick_tip": 28
-      }
-    },
     {
       "timestamp": "2026-11-12T14:44:04.003377+00:00",
       "member_count": 2892,
@@ -4629,6 +4617,22 @@
         "experimental_trend": 21,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:10:22.301194+00:00",
+      "member_count": 2908,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 154,
+        "lightroom": 158,
+        "ai_news": 89
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 44,
+        "before_after": 61,
+        "experimental_trend": 21,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4762,7 +4766,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 154,
-    "lightroom": 157,
+    "lightroom": 158,
     "ai_news": 89
   }
 }
