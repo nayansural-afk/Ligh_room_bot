@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-19T14:16:35.746247+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "analog film look with controlled grain and fade",
-      "preset_name": "Soft Haze",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "",
-      "photo_message_id": 1233,
-      "document_message_id": 1234
-    },
-    {
       "timestamp": "2026-09-19T17:35:11.832141+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3171,6 +3158,15 @@
       "tip": null,
       "photo_message_id": 1694,
       "document_message_id": 1695
+    },
+    {
+      "timestamp": "2026-12-05T22:04:55.285351+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "royal Victorian era formal portrait",
+      "title": "Royal Victorian Era Formal Portrait",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, royal Victorian era formal portrait, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1696
     }
   ],
   "style_counts": {
@@ -3194,22 +3190,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-12T14:44:04.003377+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 120,
-        "lightroom": 125,
-        "ai_news": 71
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 46,
-        "experimental_trend": 18,
-        "quick_tip": 28
-      }
-    },
     {
       "timestamp": "2026-11-12T18:46:08.550718+00:00",
       "member_count": 2892,
@@ -4633,13 +4613,29 @@
         "experimental_trend": 21,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-05T22:04:55.427230+00:00",
+      "member_count": 2908,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 155,
+        "lightroom": 158,
+        "ai_news": 89
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 44,
+        "before_after": 61,
+        "experimental_trend": 21,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
     "image generation model upgrade": 1,
     "futuristic android soft neon": 3,
     "80s retro film look candid": 6,
-    "royal Victorian era formal portrait": 5,
+    "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 6,
     "TechCrunch AI": 47,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
@@ -4765,7 +4761,7 @@
     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 154,
+    "ai_image_prompt": 155,
     "lightroom": 158,
     "ai_news": 89
   }
