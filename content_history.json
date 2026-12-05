@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-18T15:03:27.721744+00:00",
-      "content_type": "lightroom",
-      "pillar": "preset_of_the_day",
-      "style": "soft pastel tones for portraits",
-      "preset_name": "Noir Edge",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1228,
-      "document_message_id": 1229
-    },
-    {
       "timestamp": "2026-09-18T19:03:28.444241+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3175,6 +3162,15 @@
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "status": "published",
       "message_id": 1691
+    },
+    {
+      "timestamp": "2026-12-05T01:27:52.101462+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "modern high-fashion magazine cover",
+      "title": "Glamour Unveiled ✨",
+      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Ultra-detailed photorealistic rendering of a high‑fashion magazine cover portrait. The subject is captured in a tight head‑and‑shoulders composition, centered, with dramatic cinematic lighting: soft rim lights and a subtle high‑contrast backlight that accentuates cheekbones and hair texture. 85 mm prime lens simulation with a shallow depth of field, background blurred to a muted pastel gradient to highlight the subject. The overall mood is sleek, sophisticated, and glamorous, with a touch of futuristic sheen on the skin. Use a 9:16 vertical aspect ratio, perfect for mobile display, with subtle gold foil accents in the title area and a clean minimalist layout that places the face in the foreground. Render at 8K resolution for crisp detail.",
+      "status": "published",
+      "message_id": 1692
     }
   ],
   "style_counts": {
@@ -3198,22 +3194,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-11T18:30:14.939833+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 118,
-        "lightroom": 125,
-        "ai_news": 70
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 46,
-        "experimental_trend": 18,
-        "quick_tip": 28
-      }
-    },
     {
       "timestamp": "2026-11-11T21:39:06.184676+00:00",
       "member_count": 2892,
@@ -4637,6 +4617,22 @@
         "experimental_trend": 21,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-05T01:27:52.219310+00:00",
+      "member_count": 2906,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 153,
+        "lightroom": 157,
+        "ai_news": 89
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 44,
+        "before_after": 60,
+        "experimental_trend": 21,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4652,7 +4648,7 @@
     "Studio Ghibli anime version of the person": 4,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
     "rockstar stage performance dramatic lights": 5,
-    "modern high-fashion magazine cover": 5,
+    "modern high-fashion magazine cover": 6,
     "half-face extreme close-up with hard flash and film grain": 4,
     "black and white film noir detective": 5,
     "street style urban fashion editorial": 6,
@@ -4769,7 +4765,7 @@
     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 152,
+    "ai_image_prompt": 153,
     "lightroom": 157,
     "ai_news": 89
   }
