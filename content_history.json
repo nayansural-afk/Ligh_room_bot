@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-19T21:09:54.590954+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "playful bubblegum bubble shot with crimson backdrop and flash",
-      "title": "Bubblegum Blaze 🎈",
-      "ai_prompt": "Bubblegum Blaze 🎈\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Photorealistic bubblegum bubble shot,",
-      "status": "published",
-      "message_id": 1237
-    },
-    {
       "timestamp": "2026-09-20T10:45:54.440945+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3163,6 +3154,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, medieval knight armor photorealistic portrait, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
       "status": "published",
       "message_id": 1697
+    },
+    {
+      "timestamp": "2026-12-06T15:19:47.229019+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "playful bubblegum bubble shot with crimson backdrop and flash",
+      "title": "Playful Bubblegum Bubble Shot With Crimson Backdrop And Flas",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, playful bubblegum bubble shot with crimson backdrop and flash, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1698
     }
   ],
   "style_counts": {
@@ -3186,22 +3186,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-12T21:38:41.933639+00:00",
-      "member_count": 2891,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 121,
-        "lightroom": 126,
-        "ai_news": 71
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 36,
-        "before_after": 46,
-        "experimental_trend": 18,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-12T23:55:29.510093+00:00",
       "member_count": 2892,
@@ -4625,6 +4609,22 @@
         "experimental_trend": 21,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-06T15:19:47.541158+00:00",
+      "member_count": 2906,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 157,
+        "lightroom": 158,
+        "ai_news": 89
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 44,
+        "before_after": 61,
+        "experimental_trend": 21,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4654,7 +4654,7 @@
     "noir detective rainy street black and white": 4,
     "golden hour beach portrait soft rim light": 6,
     "wild west cowboy desert sunset": 6,
-    "playful bubblegum bubble shot with crimson backdrop and flash": 5,
+    "playful bubblegum bubble shot with crimson backdrop and flash": 6,
     "Hugging Face": 7,
     "Disney Pixar 3D stylized character": 6,
     "medieval knight armor photorealistic portrait": 3,
@@ -4757,7 +4757,7 @@
     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 156,
+    "ai_image_prompt": 157,
     "lightroom": 158,
     "ai_news": 89
   }
