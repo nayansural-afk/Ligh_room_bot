@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-20T21:06:54.861156+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "high-key fashion with soft contrast",
-      "preset_name": "Golden Fade",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "",
-      "photo_message_id": 1242,
-      "document_message_id": 1243
-    },
-    {
       "timestamp": "2026-09-21T12:10:27.207011+00:00",
       "content_type": "ai_image_prompt",
       "theme": "luxury fashion editorial on sport motorcycle studio shot",
@@ -3163,10 +3150,23 @@
       "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "status": "published",
       "message_id": 1702
+    },
+    {
+      "timestamp": "2026-12-07T18:38:28.606932+00:00",
+      "content_type": "lightroom",
+      "pillar": "preset_of_the_day",
+      "style": "bright minimal with neutral tones",
+      "preset_name": "Soft Haze",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1703,
+      "document_message_id": 1704
     }
   ],
   "style_counts": {
-    "bright minimal with neutral tones": 12,
+    "bright minimal with neutral tones": 13,
     "soft pastel tones for portraits": 11,
     "golden hour sunset with rich saturation": 12,
     "high-key fashion with soft contrast": 15,
@@ -3180,28 +3180,12 @@
     "warm cinematic with high contrast": 14
   },
   "pillar_counts": {
-    "preset_of_the_day": 44,
+    "preset_of_the_day": 45,
     "before_after": 62,
     "experimental_trend": 21,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-13T21:04:44.364210+00:00",
-      "member_count": 2894,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 122,
-        "lightroom": 128,
-        "ai_news": 72
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 37,
-        "before_after": 47,
-        "experimental_trend": 18,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-14T00:00:14.843447+00:00",
       "member_count": 2894,
@@ -4625,6 +4609,22 @@
         "experimental_trend": 21,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-07T18:38:28.738505+00:00",
+      "member_count": 2903,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 157,
+        "lightroom": 160,
+        "ai_news": 91
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 45,
+        "before_after": 62,
+        "experimental_trend": 21,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4760,7 +4760,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 157,
-    "lightroom": 159,
+    "lightroom": 160,
     "ai_news": 91
   }
 }
