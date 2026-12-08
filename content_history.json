@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-22T11:04:56.435474+00:00",
-      "content_type": "ai_news",
-      "theme": "Hugging Face",
-      "title": "🤖 Transformers now runs llama.cpp quants",
-      "link": "https://huggingface.co/blog/transformers-llama-cpp-quants",
-      "status": "published",
-      "message_id": 1250
-    },
-    {
       "timestamp": "2026-09-22T15:28:14.707233+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3163,6 +3154,15 @@
       "tip": null,
       "photo_message_id": 1711,
       "document_message_id": 1712
+    },
+    {
+      "timestamp": "2026-12-08T22:16:20.519626+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "modern high-fashion magazine cover",
+      "title": "Modern High-Fashion Magazine Cover",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, modern high-fashion magazine cover, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1713
     }
   ],
   "style_counts": {
@@ -3186,22 +3186,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-14T22:48:17.468459+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 124,
-        "lightroom": 130,
-        "ai_news": 73
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 37,
-        "before_after": 49,
-        "experimental_trend": 18,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-15T13:32:12.635590+00:00",
       "member_count": 2896,
@@ -4625,6 +4609,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-08T22:16:20.775086+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 159,
+        "lightroom": 162,
+        "ai_news": 92
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 62,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4640,7 +4640,7 @@
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
     "rockstar stage performance dramatic lights": 5,
-    "modern high-fashion magazine cover": 6,
+    "modern high-fashion magazine cover": 7,
     "half-face extreme close-up with hard flash and film grain": 4,
     "black and white film noir detective": 5,
     "street style urban fashion editorial": 6,
@@ -4760,7 +4760,7 @@
     "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 158,
+    "ai_image_prompt": 159,
     "lightroom": 162,
     "ai_news": 92
   }
