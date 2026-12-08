@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-21T19:48:29.669083+00:00",
-      "content_type": "lightroom",
-      "pillar": "preset_of_the_day",
-      "style": "lush green nature tones for landscapes",
-      "preset_name": "Film Dust",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1246,
-      "document_message_id": 1247
-    },
-    {
       "timestamp": "2026-09-21T22:22:07.886218+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3167,6 +3154,15 @@
       "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "status": "published",
       "message_id": 1709
+    },
+    {
+      "timestamp": "2026-12-08T06:17:38.182551+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "sports athlete action sweat and intensity",
+      "title": "Sports Athlete Action Sweat And Intensity",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, sports athlete action sweat and intensity, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1710
     }
   ],
   "style_counts": {
@@ -3190,22 +3186,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-14T16:54:56.948207+00:00",
-      "member_count": 2893,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 123,
-        "lightroom": 130,
-        "ai_news": 72
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 37,
-        "before_after": 49,
-        "experimental_trend": 18,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-14T19:34:48.376735+00:00",
       "member_count": 2892,
@@ -4629,6 +4609,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-08T06:17:38.424597+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 158,
+        "lightroom": 161,
+        "ai_news": 92
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 45,
+        "before_after": 62,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4639,7 +4635,7 @@
     "astronaut space suit helmet open": 6,
     "TechCrunch AI": 50,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
-    "sports athlete action sweat and intensity": 6,
+    "sports athlete action sweat and intensity": 7,
     "The Verge AI": 26,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
@@ -4764,7 +4760,7 @@
     "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 157,
+    "ai_image_prompt": 158,
     "lightroom": 161,
     "ai_news": 92
   }
