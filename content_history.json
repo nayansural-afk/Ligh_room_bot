@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-21T16:55:37.800031+00:00",
-      "content_type": "ai_news",
-      "theme": "TechCrunch AI",
-      "title": "🤖 With Tabby, a former accountant is using AI to make accountants obsolete",
-      "link": "https://techcrunch.com/2026/09/21/with-tabby-a-former-accountant-is-using-ai-to-make-accountants-obsolete/",
-      "status": "published",
-      "message_id": 1245
-    },
-    {
       "timestamp": "2026-09-21T19:48:29.669083+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3167,6 +3158,15 @@
       "tip": null,
       "photo_message_id": 1707,
       "document_message_id": 1708
+    },
+    {
+      "timestamp": "2026-12-08T03:52:58.813557+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Instinct & DoorDash Launch AI‑Powered Delivery Agents",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "status": "published",
+      "message_id": 1709
     }
   ],
   "style_counts": {
@@ -3190,22 +3190,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-14T13:03:45.585932+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 123,
-        "lightroom": 129,
-        "ai_news": 72
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 37,
-        "before_after": 48,
-        "experimental_trend": 18,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-14T16:54:56.948207+00:00",
       "member_count": 2893,
@@ -4629,6 +4613,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-08T03:52:58.936701+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 157,
+        "lightroom": 161,
+        "ai_news": 92
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 45,
+        "before_after": 62,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4637,7 +4637,7 @@
     "80s retro film look candid": 6,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 6,
-    "TechCrunch AI": 49,
+    "TechCrunch AI": 50,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 6,
     "The Verge AI": 26,
@@ -4760,11 +4760,12 @@
     "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 157,
     "lightroom": 161,
-    "ai_news": 91
+    "ai_news": 92
   }
 }
