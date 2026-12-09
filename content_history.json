@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-22T21:43:06.829236+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "black and white film noir detective",
-      "title": "Midnight Case 🎭",
-      "ai_prompt": "Midnight Case 🎭\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Photorealistic black-and-white film noir detective, trench coat, fedora, cigarette smoke swirling, rain-soaked alley, moody high-contrast lighting with deep shadows and subtle rim light.",
-      "status": "published",
-      "message_id": 1254
-    },
-    {
       "timestamp": "2026-09-23T10:54:41.578727+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3159,6 +3150,19 @@
       "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, astronaut space suit helmet open, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
       "status": "published",
       "message_id": 1715
+    },
+    {
+      "timestamp": "2026-12-09T20:04:17.939408+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "moody forest with teal shadows",
+      "preset_name": "Noir Edge",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1719,
+      "document_message_id": 1720
     }
   ],
   "style_counts": {
@@ -3172,32 +3176,16 @@
     "analog film look with controlled grain and fade": 14,
     "lush green nature tones for landscapes": 12,
     "dramatic black and white with heavy contrast": 14,
-    "moody forest with teal shadows": 15,
+    "moody forest with teal shadows": 16,
     "warm cinematic with high contrast": 14
   },
   "pillar_counts": {
     "preset_of_the_day": 46,
-    "before_after": 62,
+    "before_after": 63,
     "experimental_trend": 22,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-15T20:01:43.170416+00:00",
-      "member_count": 2894,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 125,
-        "lightroom": 131,
-        "ai_news": 74
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 37,
-        "before_after": 49,
-        "experimental_trend": 19,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-15T23:13:28.196669+00:00",
       "member_count": 2893,
@@ -4621,6 +4609,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-09T20:04:18.120427+00:00",
+      "member_count": 2898,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 161,
+        "lightroom": 163,
+        "ai_news": 92
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 63,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4757,7 +4761,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 161,
-    "lightroom": 162,
+    "lightroom": 163,
     "ai_news": 92
   }
 }
