@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-23T15:22:59.738385+00:00",
-      "content_type": "ai_news",
-      "theme": "OpenAI",
-      "title": "🤖 Two years of OpenAI Academy",
-      "link": "https://openai.com/index/two-years-of-openai-academy",
-      "status": "published",
-      "message_id": 1257
-    },
-    {
       "timestamp": "2026-09-23T18:43:45.979003+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3159,6 +3150,15 @@
       "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "status": "published",
       "message_id": 1721
+    },
+    {
+      "timestamp": "2026-12-10T05:21:09.712631+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "status": "published",
+      "message_id": 1722
     }
   ],
   "style_counts": {
@@ -3182,22 +3182,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-16T14:59:51.216087+00:00",
-      "member_count": 2892,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 127,
-        "lightroom": 131,
-        "ai_news": 74
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 37,
-        "before_after": 49,
-        "experimental_trend": 19,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-16T20:52:58.892650+00:00",
       "member_count": 2893,
@@ -4621,6 +4605,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-10T05:21:09.869940+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 161,
+        "lightroom": 163,
+        "ai_news": 94
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 63,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4629,7 +4629,7 @@
     "80s retro film look candid": 6,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 51,
+    "TechCrunch AI": 52,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 7,
     "The Verge AI": 26,
@@ -4754,11 +4754,12 @@
     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
     "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 161,
     "lightroom": 163,
-    "ai_news": 93
+    "ai_news": 94
   }
 }
