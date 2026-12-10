@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-23T21:53:00.282886+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "Disney Pixar 3D stylized character",
-      "title": "Disney Pixar 3D Stylized Character",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, Disney Pixar 3D stylized character, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1260
-    },
-    {
       "timestamp": "2026-09-24T11:13:53.855144+00:00",
       "content_type": "ai_image_prompt",
       "theme": "sports athlete action sweat and intensity",
@@ -3155,12 +3146,25 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
       "status": "published",
       "message_id": 1723
+    },
+    {
+      "timestamp": "2026-12-10T22:01:57.388956+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "golden hour sunset with rich saturation",
+      "preset_name": "Film Dust",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1724,
+      "document_message_id": 1725
     }
   ],
   "style_counts": {
     "bright minimal with neutral tones": 13,
     "soft pastel tones for portraits": 11,
-    "golden hour sunset with rich saturation": 12,
+    "golden hour sunset with rich saturation": 13,
     "high-key fashion with soft contrast": 15,
     "vintage polaroid faded look": 14,
     "dark street style with subtle green tint": 17,
@@ -3173,27 +3177,11 @@
   },
   "pillar_counts": {
     "preset_of_the_day": 46,
-    "before_after": 63,
+    "before_after": 64,
     "experimental_trend": 22,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-16T23:34:56.587847+00:00",
-      "member_count": 2891,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 127,
-        "lightroom": 133,
-        "ai_news": 74
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 49,
-        "experimental_trend": 20,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-17T02:11:16.744635+00:00",
       "member_count": 2891,
@@ -4617,6 +4605,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-10T22:01:57.579288+00:00",
+      "member_count": 2899,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 161,
+        "lightroom": 164,
+        "ai_news": 95
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 64,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4756,7 +4760,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 161,
-    "lightroom": 163,
+    "lightroom": 164,
     "ai_news": 95
   }
 }
