@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-24T18:44:37.710473+00:00",
-      "content_type": "lightroom",
-      "pillar": "experimental_trend",
-      "style": "warm cinematic with high contrast",
-      "preset_name": "Film Dust",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1263,
-      "document_message_id": 1264
-    },
-    {
       "timestamp": "2026-09-24T21:52:35.389976+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3163,6 +3150,15 @@
       "tip": null,
       "photo_message_id": 1727,
       "document_message_id": 1728
+    },
+    {
+      "timestamp": "2026-12-11T09:30:00.080160+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "sports athlete action sweat and intensity",
+      "title": "Sweat & Speed ⚡",
+      "ai_prompt": "Sweat & Speed ⚡\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture a professional athlete mid‑sprint",
+      "status": "published",
+      "message_id": 1729
     }
   ],
   "style_counts": {
@@ -3186,22 +3182,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-17T19:42:26.872497+00:00",
-      "member_count": 2890,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 129,
-        "lightroom": 134,
-        "ai_news": 74
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-17T22:43:24.457927+00:00",
       "member_count": 2890,
@@ -4625,6 +4605,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-11T09:30:00.259082+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 162,
+        "lightroom": 165,
+        "ai_news": 96
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 65,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4635,7 +4631,7 @@
     "astronaut space suit helmet open": 7,
     "TechCrunch AI": 53,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
-    "sports athlete action sweat and intensity": 7,
+    "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
@@ -4764,7 +4760,7 @@
     "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 161,
+    "ai_image_prompt": 162,
     "lightroom": 165,
     "ai_news": 96
   }
