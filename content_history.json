@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-24T11:13:53.855144+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "sports athlete action sweat and intensity",
-      "title": "Sports Athlete Action Sweat And Intensity",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, sports athlete action sweat and intensity, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1261
-    },
-    {
       "timestamp": "2026-09-24T15:46:11.606350+00:00",
       "content_type": "ai_image_prompt",
       "theme": "medieval knight armor photorealistic portrait",
@@ -3159,6 +3150,15 @@
       "tip": null,
       "photo_message_id": 1724,
       "document_message_id": 1725
+    },
+    {
+      "timestamp": "2026-12-11T04:16:27.664388+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "status": "published",
+      "message_id": 1726
     }
   ],
   "style_counts": {
@@ -3182,22 +3182,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-17T02:11:16.744635+00:00",
-      "member_count": 2891,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 127,
-        "lightroom": 134,
-        "ai_news": 74
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-17T15:36:02.167435+00:00",
       "member_count": 2892,
@@ -4621,6 +4605,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-11T04:16:27.827668+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 161,
+        "lightroom": 164,
+        "ai_news": 96
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 64,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4629,7 +4629,7 @@
     "80s retro film look candid": 6,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 52,
+    "TechCrunch AI": 53,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 7,
     "The Verge AI": 27,
@@ -4756,11 +4756,12 @@
     "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
     "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
     "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 161,
     "lightroom": 164,
-    "ai_news": 95
+    "ai_news": 96
   }
 }
