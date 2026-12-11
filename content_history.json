@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-24T21:52:35.389976+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "moody forest with teal shadows",
-      "preset_name": "Soft Haze",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "Use Split Toning: set Shadows hue to 180°, saturation 30",
-      "photo_message_id": 1265,
-      "document_message_id": 1266
-    },
-    {
       "timestamp": "2026-09-25T11:19:01.895720+00:00",
       "content_type": "ai_news",
       "theme": "MIT Tech Review AI",
@@ -3159,6 +3146,15 @@
       "ai_prompt": "Sweat & Speed ⚡\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture a professional athlete mid‑sprint",
       "status": "published",
       "message_id": 1729
+    },
+    {
+      "timestamp": "2026-12-11T22:57:18.496455+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 SpaceX is building a 64-foot wall around its data center. Will it stop complaint",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "status": "published",
+      "message_id": 1730
     }
   ],
   "style_counts": {
@@ -3182,22 +3178,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-17T22:43:24.457927+00:00",
-      "member_count": 2890,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 129,
-        "lightroom": 134,
-        "ai_news": 75
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-18T01:25:34.499044+00:00",
       "member_count": 2889,
@@ -4621,6 +4601,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-11T22:57:18.699318+00:00",
+      "member_count": 2903,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 162,
+        "lightroom": 165,
+        "ai_news": 97
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 65,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4629,7 +4625,7 @@
     "80s retro film look candid": 6,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 53,
+    "TechCrunch AI": 54,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
@@ -4757,11 +4753,12 @@
     "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
     "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
     "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 162,
     "lightroom": 165,
-    "ai_news": 96
+    "ai_news": 97
   }
 }
