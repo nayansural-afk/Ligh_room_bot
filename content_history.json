@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-25T15:46:22.243218+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "Disney Pixar 3D stylized character",
-      "title": "Pixie Spark 🌈",
-      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Using your selfie, transform into a Disney Pixar 3D stylized character with vibrant, smooth textures and exaggerated expressive eyes. Render in photorealistic detail, with a subtle rim light and warm golden hour back‑lighting to create depth. Use a 50mm lens simulation, shallow depth of field, 0.95 aperture, and a slight upward tilt for a dynamic portrait. Center the character with a soft vignette, composition 9:16, high resolution, and a touch of playful sparkle on the hair.",
-      "status": "published",
-      "message_id": 1268
-    },
-    {
       "timestamp": "2026-09-25T19:01:23.242038+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3155,6 +3146,19 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. A photorealistic, high‑detail image of a rockstar on a dramatic stage. The performer stands center‑stage, front view, wearing a sleek leather jacket, guitar in hand, mid‑riff, head tilted slightly. Stage lights blaze in deep blues and purples, with a bright gold spotlight on the front. The background is a blur of swirling neon lights, smoke, and a roaring crowd. Capture the moment with an 85mm prime lens, shallow depth of field, slight bokeh, cinematic framing. Use 9:16 aspect ratio for a vertical portrait that feels like a live concert snapshot.",
       "status": "published",
       "message_id": 1731
+    },
+    {
+      "timestamp": "2026-12-12T07:18:53.513393+00:00",
+      "content_type": "lightroom",
+      "pillar": "preset_of_the_day",
+      "style": "lush green nature tones for landscapes",
+      "preset_name": "Soft Haze",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1732,
+      "document_message_id": 1733
     }
   ],
   "style_counts": {
@@ -3166,34 +3170,18 @@
     "dark street style with subtle green tint": 17,
     "cool blue hour cityscape": 12,
     "analog film look with controlled grain and fade": 14,
-    "lush green nature tones for landscapes": 12,
+    "lush green nature tones for landscapes": 13,
     "dramatic black and white with heavy contrast": 14,
     "moody forest with teal shadows": 16,
     "warm cinematic with high contrast": 15
   },
   "pillar_counts": {
-    "preset_of_the_day": 46,
+    "preset_of_the_day": 47,
     "before_after": 65,
     "experimental_trend": 22,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-18T15:13:45.678301+00:00",
-      "member_count": 2888,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 130,
-        "lightroom": 134,
-        "ai_news": 76
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-18T19:18:30.688662+00:00",
       "member_count": 2888,
@@ -4617,6 +4605,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-12T07:18:53.661885+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 163,
+        "lightroom": 166,
+        "ai_news": 97
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 65,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4758,7 +4762,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 163,
-    "lightroom": 165,
+    "lightroom": 166,
     "ai_news": 97
   }
 }
