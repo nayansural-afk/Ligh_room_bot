@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-25T11:19:01.895720+00:00",
-      "content_type": "ai_news",
-      "theme": "MIT Tech Review AI",
-      "title": "🤖 Pentagon's $30M AI lie detector",
-      "link": "https://www.technologyreview.com/2026/09/25/1145144/pentagon-ai-lie-detector/",
-      "status": "published",
-      "message_id": 1267
-    },
-    {
       "timestamp": "2026-09-25T15:46:22.243218+00:00",
       "content_type": "ai_image_prompt",
       "theme": "Disney Pixar 3D stylized character",
@@ -3155,6 +3146,15 @@
       "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "status": "published",
       "message_id": 1730
+    },
+    {
+      "timestamp": "2026-12-12T04:01:55.576308+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "rockstar stage performance dramatic lights",
+      "title": "Rockstar Spotlight 🌟",
+      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. A photorealistic, high‑detail image of a rockstar on a dramatic stage. The performer stands center‑stage, front view, wearing a sleek leather jacket, guitar in hand, mid‑riff, head tilted slightly. Stage lights blaze in deep blues and purples, with a bright gold spotlight on the front. The background is a blur of swirling neon lights, smoke, and a roaring crowd. Capture the moment with an 85mm prime lens, shallow depth of field, slight bokeh, cinematic framing. Use 9:16 aspect ratio for a vertical portrait that feels like a live concert snapshot.",
+      "status": "published",
+      "message_id": 1731
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-18T01:25:34.499044+00:00",
-      "member_count": 2889,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 130,
-        "lightroom": 134,
-        "ai_news": 75
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-18T15:13:45.678301+00:00",
       "member_count": 2888,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:01:55.776710+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 163,
+        "lightroom": 165,
+        "ai_news": 97
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 46,
+        "before_after": 65,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4631,7 +4631,7 @@
     "The Verge AI": 27,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
-    "rockstar stage performance dramatic lights": 5,
+    "rockstar stage performance dramatic lights": 6,
     "modern high-fashion magazine cover": 7,
     "half-face extreme close-up with hard flash and film grain": 4,
     "black and white film noir detective": 5,
@@ -4757,7 +4757,7 @@
     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 162,
+    "ai_image_prompt": 163,
     "lightroom": 165,
     "ai_news": 97
   }
