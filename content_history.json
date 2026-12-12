@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-25T19:01:23.242038+00:00",
-      "content_type": "lightroom",
-      "pillar": "before_after",
-      "style": "moody forest with teal shadows",
-      "preset_name": "Soft Haze",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1269,
-      "document_message_id": 1270
-    },
-    {
       "timestamp": "2026-09-25T21:53:36.384303+00:00",
       "content_type": "ai_image_prompt",
       "theme": "samurai warrior traditional armor",
@@ -3159,6 +3146,15 @@
       "tip": null,
       "photo_message_id": 1732,
       "document_message_id": 1733
+    },
+    {
+      "timestamp": "2026-12-12T09:58:14.744556+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "noir detective rainy street black and white",
+      "title": "Rain‑Soaked Sleuth 🌧️",
+      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture a photorealistic noir detective on a rain‑slick city street at night, black and white. Use a 50mm lens simulation with shallow depth of field, cinematic film grain, and high contrast lighting from a lone streetlamp reflecting on wet pavement. The detective wears a trench coat, holds a cigarette, and gazes into the distance. Include subtle rain droplets, reflections, and a faint mist. Compose with the detective centered, slight tilt to convey tension, and a vertical 3:4 aspect ratio for dramatic portrait framing. Render with crisp detail and atmospheric moody ambience, suitable for Midjourney, Flux, or ChatGPT image generation.",
+      "status": "published",
+      "message_id": 1734
     }
   ],
   "style_counts": {
@@ -3182,22 +3178,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-18T19:18:30.688662+00:00",
-      "member_count": 2888,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 131,
-        "lightroom": 134,
-        "ai_news": 76
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 29
-      }
-    },
     {
       "timestamp": "2026-11-18T22:25:02.401605+00:00",
       "member_count": 2888,
@@ -4621,6 +4601,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-12T09:58:14.935086+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 164,
+        "lightroom": 166,
+        "ai_news": 97
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 65,
+        "experimental_trend": 22,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4647,7 +4643,7 @@
     "underwater mermaid / merman fantasy": 6,
     "vampire gothic elegance candlelight": 5,
     "luxury fashion editorial on sport motorcycle studio shot": 6,
-    "noir detective rainy street black and white": 4,
+    "noir detective rainy street black and white": 5,
     "golden hour beach portrait soft rim light": 6,
     "wild west cowboy desert sunset": 6,
     "playful bubblegum bubble shot with crimson backdrop and flash": 6,
@@ -4761,7 +4757,7 @@
     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 163,
+    "ai_image_prompt": 164,
     "lightroom": 166,
     "ai_news": 97
   }
