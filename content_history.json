@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-26T10:55:38.604795+00:00",
-      "content_type": "lightroom",
-      "pillar": "preset_of_the_day",
-      "style": "lush green nature tones for landscapes",
-      "preset_name": "Soft Haze",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1272,
-      "document_message_id": 1273
-    },
-    {
       "timestamp": "2026-09-26T14:55:56.903507+00:00",
       "content_type": "ai_image_prompt",
       "theme": "tropical vacation candid smartphone photo",
@@ -3155,11 +3142,24 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a candid 80s retro film scene: a young woman in a neon-lit alley, rain-slicked pavement reflecting disco lights, wearing a leather jacket, fidgeting with a handheld camera. Use high dynamic range lighting, a 50mm prime lens simulation, shallow depth of field, warm amber glow, subtle film grain, and a slightly off‑center composition. Capture the moment in a 4:5 aspect ratio, with a cinematic wide‑angle feel, and a vintage color grading reminiscent of 1980s cinema. The image should look photorealistic yet evoke nostalgic film style, with crisp details on the face and environment.",
       "status": "published",
       "message_id": 1735
+    },
+    {
+      "timestamp": "2026-12-13T02:39:48.291234+00:00",
+      "content_type": "lightroom",
+      "pillar": "experimental_trend",
+      "style": "soft pastel tones for portraits",
+      "preset_name": "Film Dust",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1736,
+      "document_message_id": 1737
     }
   ],
   "style_counts": {
     "bright minimal with neutral tones": 13,
-    "soft pastel tones for portraits": 11,
+    "soft pastel tones for portraits": 12,
     "golden hour sunset with rich saturation": 13,
     "high-key fashion with soft contrast": 15,
     "vintage polaroid faded look": 14,
@@ -3174,26 +3174,10 @@
   "pillar_counts": {
     "preset_of_the_day": 47,
     "before_after": 65,
-    "experimental_trend": 22,
+    "experimental_trend": 23,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-19T00:50:16.329139+00:00",
-      "member_count": 2888,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 131,
-        "lightroom": 135,
-        "ai_news": 76
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 30
-      }
-    },
     {
       "timestamp": "2026-11-19T15:20:43.454095+00:00",
       "member_count": 2888,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 22,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-13T02:39:48.425381+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 165,
+        "lightroom": 167,
+        "ai_news": 97
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 65,
+        "experimental_trend": 23,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4758,7 +4758,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 165,
-    "lightroom": 166,
+    "lightroom": 167,
     "ai_news": 97
   }
 }
