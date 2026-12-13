@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-26T18:09:44.350071+00:00",
-      "content_type": "ai_news",
-      "theme": "The Verge AI",
-      "title": "🤖 OpenAI pauses training of its ‘most capable models’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1001049/openai-training-pause",
-      "status": "published",
-      "message_id": 1275
-    },
-    {
       "timestamp": "2026-09-26T21:41:34.160997+00:00",
       "content_type": "ai_image_prompt",
       "theme": "wild west cowboy desert sunset",
@@ -3155,6 +3146,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, oil painting classical museum portrait style, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
       "status": "published",
       "message_id": 1738
+    },
+    {
+      "timestamp": "2026-12-13T07:47:31.549421+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "status": "published",
+      "message_id": 1739
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-19T19:26:07.326745+00:00",
-      "member_count": 2889,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 131,
-        "lightroom": 136,
-        "ai_news": 77
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 50,
-        "experimental_trend": 20,
-        "quick_tip": 31
-      }
-    },
     {
       "timestamp": "2026-11-19T22:30:29.041630+00:00",
       "member_count": null,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 23,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:47:31.802336+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 166,
+        "lightroom": 167,
+        "ai_news": 98
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 65,
+        "experimental_trend": 23,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4625,7 +4625,7 @@
     "80s retro film look candid": 7,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 54,
+    "TechCrunch AI": 55,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
@@ -4754,11 +4754,12 @@
     "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
     "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
     "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 166,
     "lightroom": 167,
-    "ai_news": 97
+    "ai_news": 98
   }
 }
