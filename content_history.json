@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-27T15:34:46.261182+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "black and white film noir detective",
-      "title": "Black And White Film Noir Detective",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, black and white film noir detective, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1279
-    },
-    {
       "timestamp": "2026-09-27T18:45:31.163826+00:00",
       "content_type": "ai_news",
       "theme": "The Verge AI",
@@ -3159,13 +3150,26 @@
       "tip": null,
       "photo_message_id": 1742,
       "document_message_id": 1743
+    },
+    {
+      "timestamp": "2026-12-14T05:22:15.409553+00:00",
+      "content_type": "lightroom",
+      "pillar": "experimental_trend",
+      "style": "high-key fashion with soft contrast",
+      "preset_name": "Teal Mood",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1744,
+      "document_message_id": 1745
     }
   ],
   "style_counts": {
     "bright minimal with neutral tones": 14,
     "soft pastel tones for portraits": 12,
     "golden hour sunset with rich saturation": 13,
-    "high-key fashion with soft contrast": 15,
+    "high-key fashion with soft contrast": 16,
     "vintage polaroid faded look": 14,
     "dark street style with subtle green tint": 17,
     "cool blue hour cityscape": 12,
@@ -3178,26 +3182,10 @@
   "pillar_counts": {
     "preset_of_the_day": 47,
     "before_after": 67,
-    "experimental_trend": 23,
+    "experimental_trend": 24,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-20T14:58:43.103805+00:00",
-      "member_count": 2894,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 131,
-        "lightroom": 138,
-        "ai_news": 77
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 51,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-20T19:01:22.305341+00:00",
       "member_count": 2894,
@@ -4621,6 +4609,22 @@
         "experimental_trend": 23,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-14T05:22:15.609277+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 166,
+        "lightroom": 170,
+        "ai_news": 98
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 67,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4763,7 +4767,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 166,
-    "lightroom": 169,
+    "lightroom": 170,
     "ai_news": 98
   }
 }
