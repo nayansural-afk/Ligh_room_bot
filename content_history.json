@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-27T18:45:31.163826+00:00",
-      "content_type": "ai_news",
-      "theme": "The Verge AI",
-      "title": "🤖 OpenAI agents tried to ‘bruteforce’ a UN website",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1001178/openai-agents-bruteforce-un-website",
-      "status": "published",
-      "message_id": 1280
-    },
-    {
       "timestamp": "2026-09-27T21:43:37.424184+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3163,6 +3154,15 @@
       "tip": null,
       "photo_message_id": 1744,
       "document_message_id": 1745
+    },
+    {
+      "timestamp": "2026-12-14T08:21:02.414553+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "status": "published",
+      "message_id": 1746
     }
   ],
   "style_counts": {
@@ -3186,22 +3186,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-20T19:01:22.305341+00:00",
-      "member_count": 2894,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 131,
-        "lightroom": 138,
-        "ai_news": 77
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 51,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-20T22:01:59.493424+00:00",
       "member_count": 2893,
@@ -4625,6 +4609,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-14T08:21:02.569662+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 166,
+        "lightroom": 170,
+        "ai_news": 99
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 67,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4633,7 +4633,7 @@
     "80s retro film look candid": 7,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 55,
+    "TechCrunch AI": 56,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
@@ -4763,11 +4763,12 @@
     "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
     "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 166,
     "lightroom": 170,
-    "ai_news": 98
+    "ai_news": 99
   }
 }
