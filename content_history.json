@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-28T20:55:25.140670+00:00",
-      "content_type": "lightroom",
-      "pillar": "preset_of_the_day",
-      "style": "warm cinematic with high contrast",
-      "preset_name": "Street Ember",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1286,
-      "document_message_id": 1287
-    },
-    {
       "timestamp": "2026-09-28T23:35:38.273640+00:00",
       "content_type": "ai_news",
       "theme": "MIT Tech Review AI",
@@ -3155,6 +3142,19 @@
       "ai_prompt": "Steampunk Workshop Glow ⚙️\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Photorealistic, highly detailed shot of a steampunk inventor in their workshop. Warm amber lighting from brass Edison bulbs, soft rim light highlighting brass gears, copper pipes, and swirling steam. 50mm lens, shallow depth of field, subtle motion blur on moving pistons. Composition: tight close‑up on the inventor’s profile with the workshop’s cluttered machinery and blueprint scrolls in the background, a hint of a clockwork device in the lower right. Lens flare and light shafts",
       "status": "published",
       "message_id": 1749
+    },
+    {
+      "timestamp": "2026-12-15T14:29:21.749936+00:00",
+      "content_type": "lightroom",
+      "pillar": "preset_of_the_day",
+      "style": "moody forest with teal shadows",
+      "preset_name": "Film Dust",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1750,
+      "document_message_id": 1751
     }
   ],
   "style_counts": {
@@ -3168,32 +3168,16 @@
     "analog film look with controlled grain and fade": 14,
     "lush green nature tones for landscapes": 14,
     "dramatic black and white with heavy contrast": 14,
-    "moody forest with teal shadows": 16,
+    "moody forest with teal shadows": 17,
     "warm cinematic with high contrast": 15
   },
   "pillar_counts": {
-    "preset_of_the_day": 47,
+    "preset_of_the_day": 48,
     "before_after": 67,
     "experimental_trend": 24,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-21T17:55:03.711599+00:00",
-      "member_count": 2898,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 133,
-        "lightroom": 139,
-        "ai_news": 78
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 52,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-21T20:42:19.375245+00:00",
       "member_count": 2898,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-15T14:29:21.914880+00:00",
+      "member_count": 2900,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 167,
+        "lightroom": 171,
+        "ai_news": 101
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 67,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4762,7 +4762,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 167,
-    "lightroom": 170,
+    "lightroom": 171,
     "ai_news": 101
   }
 }
