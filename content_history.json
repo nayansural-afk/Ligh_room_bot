@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-28T18:33:09.930866+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "vampire gothic elegance candlelight",
-      "title": "Midnight Candle 💫",
-      "ai_prompt": "Midnight Candle 💫\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Photograph a refined vampire in candlelit gothic elegance. Use a 85mm prime lens at f/1.4, cinematic depth of field, soft rim lighting from a single flickering candle, casting dramatic chiaroscuro shadows across the face. Position the subject at a 3:4 ratio frame, close‑up, slightly off‑center, with a blurred, ornate candlelit chandelier in",
-      "status": "published",
-      "message_id": 1285
-    },
-    {
       "timestamp": "2026-09-28T20:55:25.140670+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3155,6 +3146,15 @@
       "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "status": "published",
       "message_id": 1748
+    },
+    {
+      "timestamp": "2026-12-15T11:45:27.893108+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "steampunk inventor workshop",
+      "title": "Steampunk Workshop Glow ⚙️",
+      "ai_prompt": "Steampunk Workshop Glow ⚙️\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Photorealistic, highly detailed shot of a steampunk inventor in their workshop. Warm amber lighting from brass Edison bulbs, soft rim light highlighting brass gears, copper pipes, and swirling steam. 50mm lens, shallow depth of field, subtle motion blur on moving pistons. Composition: tight close‑up on the inventor’s profile with the workshop’s cluttered machinery and blueprint scrolls in the background, a hint of a clockwork device in the lower right. Lens flare and light shafts",
+      "status": "published",
+      "message_id": 1749
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-21T14:19:33.080958+00:00",
-      "member_count": 2897,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 132,
-        "lightroom": 139,
-        "ai_news": 78
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 52,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-21T17:55:03.711599+00:00",
       "member_count": 2898,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-15T11:45:28.058460+00:00",
+      "member_count": 2899,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 167,
+        "lightroom": 170,
+        "ai_news": 101
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 67,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4653,7 +4653,7 @@
     "MIT Tech Review AI": 5,
     "samurai warrior traditional armor": 6,
     "tropical vacation candid smartphone photo": 7,
-    "steampunk inventor workshop": 4,
+    "steampunk inventor workshop": 5,
     "fantasy mage glowing magic portrait": 4,
     "oil painting classical museum portrait style": 5
   },
@@ -4761,7 +4761,7 @@
     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 166,
+    "ai_image_prompt": 167,
     "lightroom": 170,
     "ai_news": 101
   }
