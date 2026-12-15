@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-27T21:43:37.424184+00:00",
-      "content_type": "lightroom",
-      "pillar": "preset_of_the_day",
-      "style": "bright minimal with neutral tones",
-      "preset_name": "Film Dust",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1281,
-      "document_message_id": 1282
-    },
-    {
       "timestamp": "2026-09-28T13:06:05.196427+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3163,6 +3150,15 @@
       "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "status": "published",
       "message_id": 1746
+    },
+    {
+      "timestamp": "2026-12-15T00:46:02.954022+00:00",
+      "content_type": "ai_news",
+      "theme": "Hugging Face",
+      "title": "🤖 Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "status": "published",
+      "message_id": 1747
     }
   ],
   "style_counts": {
@@ -3186,22 +3182,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-20T22:01:59.493424+00:00",
-      "member_count": 2893,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 132,
-        "lightroom": 138,
-        "ai_news": 77
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 51,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-21T00:26:34.172534+00:00",
       "member_count": 2892,
@@ -4625,6 +4605,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-15T00:46:03.159521+00:00",
+      "member_count": 2900,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 166,
+        "lightroom": 170,
+        "ai_news": 100
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 47,
+        "before_after": 67,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4655,7 +4651,7 @@
     "golden hour beach portrait soft rim light": 6,
     "wild west cowboy desert sunset": 6,
     "playful bubblegum bubble shot with crimson backdrop and flash": 6,
-    "Hugging Face": 7,
+    "Hugging Face": 8,
     "Disney Pixar 3D stylized character": 6,
     "medieval knight armor photorealistic portrait": 3,
     "MIT Tech Review AI": 5,
@@ -4764,11 +4760,12 @@
     "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
     "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "https://huggingface.co/blog/ibm-research/programmatic-inference"
   ],
   "content_type_counts": {
     "ai_image_prompt": 166,
     "lightroom": 170,
-    "ai_news": 99
+    "ai_news": 100
   }
 }
