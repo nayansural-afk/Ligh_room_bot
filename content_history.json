@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-28T23:35:38.273640+00:00",
-      "content_type": "ai_news",
-      "theme": "MIT Tech Review AI",
-      "title": "🤖 Roundtables: The Deadly Failures of The Virtual Border Wall",
-      "link": "https://www.technologyreview.com/2026/09/28/1144890/roundtables-the-deadly-failures-of-the-virtual-border-wall/",
-      "status": "published",
-      "message_id": 1288
-    },
-    {
       "timestamp": "2026-09-29T12:15:51.707346+00:00",
       "content_type": "ai_image_prompt",
       "theme": "royal Victorian era formal portrait",
@@ -3155,6 +3146,15 @@
       "tip": null,
       "photo_message_id": 1750,
       "document_message_id": 1751
+    },
+    {
+      "timestamp": "2026-12-16T01:58:05.774677+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "status": "published",
+      "message_id": 1752
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-21T20:42:19.375245+00:00",
-      "member_count": 2898,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 134,
-        "lightroom": 139,
-        "ai_news": 78
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 52,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-21T23:37:39.158685+00:00",
       "member_count": 2896,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-16T01:58:05.909871+00:00",
+      "member_count": 2902,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 167,
+        "lightroom": 171,
+        "ai_news": 102
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 67,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4625,7 +4625,7 @@
     "80s retro film look candid": 7,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 57,
+    "TechCrunch AI": 58,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
@@ -4758,11 +4758,12 @@
     "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
     "https://huggingface.co/blog/ibm-research/programmatic-inference",
-    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 167,
     "lightroom": 171,
-    "ai_news": 101
+    "ai_news": 102
   }
 }
