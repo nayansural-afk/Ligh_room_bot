@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-29T16:50:48.763681+00:00",
-      "content_type": "ai_news",
-      "theme": "The Verge AI",
-      "title": "🤖 OpenAI DevDay 2026: The biggest news and announcements",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1001681/openai-devday-2026-biggest-news-announcements",
-      "status": "published",
-      "message_id": 1290
-    },
-    {
       "timestamp": "2026-09-29T19:42:26.843147+00:00",
       "content_type": "ai_image_prompt",
       "theme": "underwater mermaid / merman fantasy",
@@ -3159,6 +3150,19 @@
       "tip": null,
       "photo_message_id": 1753,
       "document_message_id": 1754
+    },
+    {
+      "timestamp": "2026-12-16T07:13:42.495573+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "cool blue hour cityscape",
+      "preset_name": "Quiet Glow",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1755,
+      "document_message_id": 1756
     }
   ],
   "style_counts": {
@@ -3168,7 +3172,7 @@
     "high-key fashion with soft contrast": 16,
     "vintage polaroid faded look": 15,
     "dark street style with subtle green tint": 17,
-    "cool blue hour cityscape": 12,
+    "cool blue hour cityscape": 13,
     "analog film look with controlled grain and fade": 14,
     "lush green nature tones for landscapes": 14,
     "dramatic black and white with heavy contrast": 14,
@@ -3177,27 +3181,11 @@
   },
   "pillar_counts": {
     "preset_of_the_day": 48,
-    "before_after": 68,
+    "before_after": 69,
     "experimental_trend": 24,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-22T14:10:54.369587+00:00",
-      "member_count": 2898,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 136,
-        "lightroom": 139,
-        "ai_news": 78
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 52,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-22T18:22:23.989842+00:00",
       "member_count": 2900,
@@ -4621,6 +4609,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-16T07:13:42.689110+00:00",
+      "member_count": 2900,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 167,
+        "lightroom": 173,
+        "ai_news": 102
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 69,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4767,7 +4771,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 167,
-    "lightroom": 172,
+    "lightroom": 173,
     "ai_news": 102
   }
 }
