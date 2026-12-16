@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-30T16:45:19.619012+00:00",
-      "content_type": "lightroom",
-      "pillar": "before_after",
-      "style": "cool blue hour cityscape",
-      "preset_name": "Blue Hour Glow",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1294,
-      "document_message_id": 1295
-    },
-    {
       "timestamp": "2026-09-30T19:43:48.226595+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3163,6 +3150,15 @@
       "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "status": "published",
       "message_id": 1759
+    },
+    {
+      "timestamp": "2026-12-16T22:26:08.747285+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "half-face extreme close-up with hard flash and film grain",
+      "title": "Half-Face Extreme Close-Up With Hard Flash And Film Grain",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, half-face extreme close-up with hard flash and film grain, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1760
     }
   ],
   "style_counts": {
@@ -3186,22 +3182,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-23T17:32:08.076451+00:00",
-      "member_count": 2902,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 137,
-        "lightroom": 141,
-        "ai_news": 79
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 39,
-        "before_after": 53,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-23T22:30:07.681419+00:00",
       "member_count": 2900,
@@ -4625,6 +4605,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-16T22:26:08.883746+00:00",
+      "member_count": 2898,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 170,
+        "lightroom": 173,
+        "ai_news": 103
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 69,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4641,7 +4637,7 @@
     "cinematic low-angle outdoor portrait with wildflowers and sky": 6,
     "rockstar stage performance dramatic lights": 6,
     "modern high-fashion magazine cover": 7,
-    "half-face extreme close-up with hard flash and film grain": 4,
+    "half-face extreme close-up with hard flash and film grain": 5,
     "black and white film noir detective": 5,
     "street style urban fashion editorial": 6,
     "1920s Hollywood glamour studio portrait": 5,
@@ -4771,7 +4767,7 @@
     "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 169,
+    "ai_image_prompt": 170,
     "lightroom": 173,
     "ai_news": 103
   }
