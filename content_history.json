@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-29T19:42:26.843147+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "underwater mermaid / merman fantasy",
-      "title": "Aqua Siren 🌊",
-      "ai_prompt": "Aqua Siren 🌊\n\nDo not change the face. Keep exact facial features, identity, skin tone",
-      "status": "published",
-      "message_id": 1291
-    },
-    {
       "timestamp": "2026-09-29T22:44:53.301132+00:00",
       "content_type": "ai_image_prompt",
       "theme": "noir detective rainy street black and white",
@@ -3163,6 +3154,15 @@
       "tip": null,
       "photo_message_id": 1755,
       "document_message_id": 1756
+    },
+    {
+      "timestamp": "2026-12-16T08:51:33.729541+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "cinematic low-angle outdoor portrait with wildflowers and sky",
+      "title": "Blooming Hero 🌸",
+      "ai_prompt": "Blooming Hero 🌸\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Create a cinematic low-angle outdoor portrait, capturing the subject against a vast, cloud-dotted sky with vibrant wildflowers at the edges. Use soft golden-hour lighting that bathes the face in warm, natural glow, with a subtle rim light around the hair. Shoot with a 50mm prime lens simulation, shallow depth of field to blur the background, emphasizing the subject's eyes. Composition: low-angle, subject slightly off-center, wildflowers framing the bottom, horizon low, giving a dramatic, expansive feel. Photorealistic,",
+      "status": "published",
+      "message_id": 1757
     }
   ],
   "style_counts": {
@@ -3186,22 +3186,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-22T18:22:23.989842+00:00",
-      "member_count": 2900,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 136,
-        "lightroom": 140,
-        "ai_news": 78
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 53,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-22T20:52:31.811382+00:00",
       "member_count": 2901,
@@ -4625,6 +4609,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:51:33.863166+00:00",
+      "member_count": 2900,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 168,
+        "lightroom": 173,
+        "ai_news": 102
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 69,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4638,7 +4638,7 @@
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
     "Studio Ghibli anime version of the person": 5,
-    "cinematic low-angle outdoor portrait with wildflowers and sky": 5,
+    "cinematic low-angle outdoor portrait with wildflowers and sky": 6,
     "rockstar stage performance dramatic lights": 6,
     "modern high-fashion magazine cover": 7,
     "half-face extreme close-up with hard flash and film grain": 4,
@@ -4770,7 +4770,7 @@
     "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 167,
+    "ai_image_prompt": 168,
     "lightroom": 173,
     "ai_news": 102
   }
