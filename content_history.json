@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-30T12:01:40.897598+00:00",
-      "content_type": "ai_news",
-      "theme": "TechCrunch AI",
-      "title": "🤖 Airbnb adds AI search, more social features",
-      "link": "https://techcrunch.com/2026/09/30/airbnb-adds-ai-search-more-social-features/",
-      "status": "published",
-      "message_id": 1293
-    },
-    {
       "timestamp": "2026-09-30T16:45:19.619012+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3163,6 +3154,15 @@
       "ai_prompt": "Rider Chic 🏍️\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic luxury fashion editorial set in a high‑tech motorcycle studio. The model stands beside a gleaming sport bike, wearing a sleek leather jacket with metallic accents, tailored trousers, and high‑fashion sneakers. Use dramatic studio lighting with a warm rim glow and subtle back‑light to highlight the chrome details, creating a cinematic contrast. Shoot with a 85mm prime lens feel, shallow depth of field, soft bokeh, and a slight tilt‑shift effect. Compose in a tight mid‑shot, head‑to‑toe, centered on the model and bike, with a clean, minimal background. Set the aspect ratio to",
       "status": "published",
       "message_id": 1758
+    },
+    {
+      "timestamp": "2026-12-16T20:12:36.945521+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "status": "published",
+      "message_id": 1759
     }
   ],
   "style_counts": {
@@ -3186,22 +3186,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-22T23:55:54.526199+00:00",
-      "member_count": 2901,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 136,
-        "lightroom": 141,
-        "ai_news": 79
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 39,
-        "before_after": 53,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-23T17:32:08.076451+00:00",
       "member_count": 2902,
@@ -4625,6 +4609,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-16T20:12:37.136423+00:00",
+      "member_count": 2899,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 169,
+        "lightroom": 173,
+        "ai_news": 103
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 69,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4633,7 +4633,7 @@
     "80s retro film look candid": 7,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 58,
+    "TechCrunch AI": 59,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
@@ -4767,11 +4767,12 @@
     "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
     "https://huggingface.co/blog/ibm-research/programmatic-inference",
     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 169,
     "lightroom": 173,
-    "ai_news": 102
+    "ai_news": 103
   }
 }
