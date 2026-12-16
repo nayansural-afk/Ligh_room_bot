@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-29T12:15:51.707346+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "royal Victorian era formal portrait",
-      "title": "Victorian Royal Glow 👑",
-      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic, highly detailed Victorian era formal portrait of a monarch in regal attire. Use soft, diffused golden hour lighting with a subtle rim light on the shoulders to emphasize the opulent lace and velvet textures. Capture with a 50mm prime lens simulation, shallow depth of field, slight bokeh background, and a 3:4 aspect ratio. Compose the subject centered, head slightly tilted, holding a silver scepter, with a backdrop of a richly embroidered curtain. Add a subtle warm vignette to enhance the nostalgic Victorian atmosphere. Ensure the image is polished, elegant, and evocative of royal splendor.",
-      "status": "published",
-      "message_id": 1289
-    },
-    {
       "timestamp": "2026-09-29T16:50:48.763681+00:00",
       "content_type": "ai_news",
       "theme": "The Verge AI",
@@ -3155,6 +3146,19 @@
       "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "status": "published",
       "message_id": 1752
+    },
+    {
+      "timestamp": "2026-12-16T04:58:38.137744+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "vintage polaroid faded look",
+      "preset_name": "Amber Drift",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1753,
+      "document_message_id": 1754
     }
   ],
   "style_counts": {
@@ -3162,7 +3166,7 @@
     "soft pastel tones for portraits": 12,
     "golden hour sunset with rich saturation": 13,
     "high-key fashion with soft contrast": 16,
-    "vintage polaroid faded look": 14,
+    "vintage polaroid faded look": 15,
     "dark street style with subtle green tint": 17,
     "cool blue hour cityscape": 12,
     "analog film look with controlled grain and fade": 14,
@@ -3173,27 +3177,11 @@
   },
   "pillar_counts": {
     "preset_of_the_day": 48,
-    "before_after": 67,
+    "before_after": 68,
     "experimental_trend": 24,
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-21T23:37:39.158685+00:00",
-      "member_count": 2896,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 135,
-        "lightroom": 139,
-        "ai_news": 78
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 38,
-        "before_after": 52,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-22T14:10:54.369587+00:00",
       "member_count": 2898,
@@ -4617,6 +4605,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-16T04:58:38.267762+00:00",
+      "member_count": 2901,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 167,
+        "lightroom": 172,
+        "ai_news": 102
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 68,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4763,7 +4767,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 167,
-    "lightroom": 171,
+    "lightroom": 172,
     "ai_news": 102
   }
 }
