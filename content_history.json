@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-09-30T22:42:23.652463+00:00",
-      "content_type": "lightroom",
-      "pillar": "experimental_trend",
-      "style": "analog film look with controlled grain and fade",
-      "preset_name": "Amber Drift",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1298,
-      "document_message_id": 1299
-    },
-    {
       "timestamp": "2026-10-01T12:34:39.621998+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3159,6 +3146,15 @@
       "tip": null,
       "photo_message_id": 1761,
       "document_message_id": 1762
+    },
+    {
+      "timestamp": "2026-12-17T12:30:03.881861+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "cinematic low-angle outdoor portrait with wildflowers and sky",
+      "title": "Wildflower Lens 🌺",
+      "ai_prompt": "Wildflower Lens 🌺\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture a cinematic low‑angle portrait of the subject standing amid a field of vibrant wildflowers under a clear blue sky. Use a 50mm f/1.8 lens simulation for shallow depth of field, with a subtle rim of warm backlight from late afternoon sun. The composition frames the subject from below, shoulders slightly tilted upward, eyes looking toward the horizon. Add soft rim lighting to highlight hair strands, and a gentle lens flare in the upper corner. Apply high",
+      "status": "published",
+      "message_id": 1763
     }
   ],
   "style_counts": {
@@ -3182,22 +3178,6 @@
     "quick_tip": 35
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-24T01:57:14.222118+00:00",
-      "member_count": 2899,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 137,
-        "lightroom": 142,
-        "ai_news": 80
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 39,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-24T04:07:49.262844+00:00",
       "member_count": 2898,
@@ -4621,6 +4601,22 @@
         "experimental_trend": 24,
         "quick_tip": 35
       }
+    },
+    {
+      "timestamp": "2026-12-17T12:30:04.141239+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 171,
+        "lightroom": 174,
+        "ai_news": 103
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 24,
+        "quick_tip": 35
+      }
     }
   ],
   "theme_counts": {
@@ -4634,7 +4630,7 @@
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
     "Studio Ghibli anime version of the person": 5,
-    "cinematic low-angle outdoor portrait with wildflowers and sky": 6,
+    "cinematic low-angle outdoor portrait with wildflowers and sky": 7,
     "rockstar stage performance dramatic lights": 6,
     "modern high-fashion magazine cover": 7,
     "half-face extreme close-up with hard flash and film grain": 5,
@@ -4767,7 +4763,7 @@
     "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 170,
+    "ai_image_prompt": 171,
     "lightroom": 174,
     "ai_news": 103
   }
