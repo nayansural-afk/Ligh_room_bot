@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-01T19:57:51.477599+00:00",
-      "content_type": "ai_news",
-      "theme": "The Verge AI",
-      "title": "🤖 Google’s new Guided Vision feature can help you read the fine print",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1003756/google-gemini-live-guided-vision",
-      "status": "published",
-      "message_id": 1304
-    },
-    {
       "timestamp": "2026-10-01T22:56:52.603113+00:00",
       "content_type": "ai_image_prompt",
       "theme": "ancient Egyptian pharaoh / queen gold and linen",
@@ -3155,6 +3146,19 @@
       "tip": "Add a subtle grain in the Effects panel (Grain slider ~10–15), then apply a radial gradient mask to",
       "photo_message_id": 1766,
       "document_message_id": 1767
+    },
+    {
+      "timestamp": "2026-12-17T22:36:54.899590+00:00",
+      "content_type": "lightroom",
+      "pillar": "quick_tip",
+      "style": "vintage polaroid faded look",
+      "preset_name": "Noir Edge",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": "",
+      "photo_message_id": 1768,
+      "document_message_id": 1769
     }
   ],
   "style_counts": {
@@ -3162,7 +3166,7 @@
     "soft pastel tones for portraits": 12,
     "golden hour sunset with rich saturation": 13,
     "high-key fashion with soft contrast": 16,
-    "vintage polaroid faded look": 16,
+    "vintage polaroid faded look": 17,
     "dark street style with subtle green tint": 17,
     "cool blue hour cityscape": 13,
     "analog film look with controlled grain and fade": 16,
@@ -3175,25 +3179,9 @@
     "preset_of_the_day": 48,
     "before_after": 70,
     "experimental_trend": 25,
-    "quick_tip": 36
+    "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-24T21:03:29.086569+00:00",
-      "member_count": 2902,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 139,
-        "lightroom": 143,
-        "ai_news": 80
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 40,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-24T23:40:55.861466+00:00",
       "member_count": 2901,
@@ -4617,6 +4605,22 @@
         "experimental_trend": 25,
         "quick_tip": 36
       }
+    },
+    {
+      "timestamp": "2026-12-17T22:36:55.106973+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 171,
+        "lightroom": 177,
+        "ai_news": 103
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 25,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4764,7 +4768,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 171,
-    "lightroom": 176,
+    "lightroom": 177,
     "ai_news": 103
   }
 }
