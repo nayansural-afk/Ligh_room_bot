@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-02T11:59:32.391447+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "cool blue hour cityscape",
-      "preset_name": "Quiet Glow",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "",
-      "photo_message_id": 1306,
-      "document_message_id": 1307
-    },
-    {
       "timestamp": "2026-10-02T16:34:29.350898+00:00",
       "content_type": "ai_image_prompt",
       "theme": "rockstar stage performance dramatic lights",
@@ -3159,6 +3146,15 @@
       "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "status": "published",
       "message_id": 1770
+    },
+    {
+      "timestamp": "2026-12-18T16:40:02.594459+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🚀 OpenAI Unveils Live Video Chat in ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "status": "published",
+      "message_id": 1771
     }
   ],
   "style_counts": {
@@ -3182,22 +3178,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-25T02:50:47.771772+00:00",
-      "member_count": 2899,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 140,
-        "lightroom": 143,
-        "ai_news": 81
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 40,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-25T16:53:08.556279+00:00",
       "member_count": 2903,
@@ -4621,6 +4601,22 @@
         "experimental_trend": 25,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-18T16:40:02.884837+00:00",
+      "member_count": 2894,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 171,
+        "lightroom": 177,
+        "ai_news": 105
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 25,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4629,7 +4625,7 @@
     "80s retro film look candid": 7,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 59,
+    "TechCrunch AI": 60,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 27,
@@ -4765,11 +4761,12 @@
     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
     "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 171,
     "lightroom": 177,
-    "ai_news": 104
+    "ai_news": 105
   }
 }
