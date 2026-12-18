@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-02T19:39:17.205583+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "tropical vacation candid smartphone photo",
-      "title": "Tropical Vacation Candid Smartphone Photo",
-      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, tropical vacation candid smartphone photo, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
-      "status": "published",
-      "message_id": 1309
-    },
-    {
       "timestamp": "2026-10-02T22:39:44.056177+00:00",
       "content_type": "ai_image_prompt",
       "theme": "royal Victorian era formal portrait",
@@ -3155,6 +3146,19 @@
       "ai_prompt": "Arcane Glow ✨\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic portrait of a fantasy mage in a close‑up, 3:4 aspect ratio. Use dramatic back‑lit, rim lighting that casts a soft halo of golden and electric blue around the shoulders. The mage's robes should shimmer with a faint",
       "status": "published",
       "message_id": 1772
+    },
+    {
+      "timestamp": "2026-12-18T22:31:36.221354+00:00",
+      "content_type": "lightroom",
+      "pillar": "experimental_trend",
+      "style": "dramatic black and white with heavy contrast",
+      "preset_name": "Teal Mood",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1773,
+      "document_message_id": 1774
     }
   ],
   "style_counts": {
@@ -3167,33 +3171,17 @@
     "cool blue hour cityscape": 13,
     "analog film look with controlled grain and fade": 16,
     "lush green nature tones for landscapes": 14,
-    "dramatic black and white with heavy contrast": 14,
+    "dramatic black and white with heavy contrast": 15,
     "moody forest with teal shadows": 17,
     "warm cinematic with high contrast": 15
   },
   "pillar_counts": {
     "preset_of_the_day": 48,
     "before_after": 70,
-    "experimental_trend": 25,
+    "experimental_trend": 26,
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-25T20:25:02.388815+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 140,
-        "lightroom": 144,
-        "ai_news": 82
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 40,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-25T23:24:30.459160+00:00",
       "member_count": 2903,
@@ -4617,6 +4605,22 @@
         "experimental_trend": 25,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-18T22:31:36.404226+00:00",
+      "member_count": 2892,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 172,
+        "lightroom": 178,
+        "ai_news": 105
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4766,7 +4770,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 172,
-    "lightroom": 177,
+    "lightroom": 178,
     "ai_news": 105
   }
 }
