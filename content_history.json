@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-01T22:56:52.603113+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "ancient Egyptian pharaoh / queen gold and linen",
-      "title": "Golden Pharaoh Glow 👑",
-      "ai_prompt": "Golden Pharaoh Glow 👑\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic portrait of an ancient Egyptian pharaoh or queen adorned in opulent gold regalia and flowing linen. The subject stands in a dimly lit temple corridor,",
-      "status": "published",
-      "message_id": 1305
-    },
-    {
       "timestamp": "2026-10-02T11:59:32.391447+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3159,6 +3150,15 @@
       "tip": "",
       "photo_message_id": 1768,
       "document_message_id": 1769
+    },
+    {
+      "timestamp": "2026-12-18T12:05:22.293232+00:00",
+      "content_type": "ai_news",
+      "theme": "Hugging Face",
+      "title": "🔊 Arabic ASR Powered by NVIDIA Nemotron 3.5",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "status": "published",
+      "message_id": 1770
     }
   ],
   "style_counts": {
@@ -3182,22 +3182,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-24T23:40:55.861466+00:00",
-      "member_count": 2901,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 139,
-        "lightroom": 143,
-        "ai_news": 81
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 40,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 32
-      }
-    },
     {
       "timestamp": "2026-11-25T02:50:47.771772+00:00",
       "member_count": 2899,
@@ -4621,6 +4605,22 @@
         "experimental_trend": 25,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-18T12:05:22.422141+00:00",
+      "member_count": 2895,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 171,
+        "lightroom": 177,
+        "ai_news": 104
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 25,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4651,7 +4651,7 @@
     "golden hour beach portrait soft rim light": 6,
     "wild west cowboy desert sunset": 6,
     "playful bubblegum bubble shot with crimson backdrop and flash": 6,
-    "Hugging Face": 8,
+    "Hugging Face": 9,
     "Disney Pixar 3D stylized character": 6,
     "medieval knight armor photorealistic portrait": 3,
     "MIT Tech Review AI": 5,
@@ -4764,11 +4764,12 @@
     "https://huggingface.co/blog/ibm-research/programmatic-inference",
     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
     "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
   ],
   "content_type_counts": {
     "ai_image_prompt": 171,
     "lightroom": 177,
-    "ai_news": 103
+    "ai_news": 104
   }
 }
