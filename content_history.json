@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-02T22:39:44.056177+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "royal Victorian era formal portrait",
-      "title": "Victorian Regal Portrait 👑",
-      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic, highly detailed portrait in a formal Victorian setting. Use a 50mm prime lens simulation for a natural depth of field, capturing sharp details on the face while softly blurring the ornate lace collar and jeweled brooch. Set lighting to a warm, diffused golden hour glow that highlights the subtle creases and fine hair strands, with a gentle rim light to accentuate the profile. Compose the shot with the subject slightly off‑center, head‑and‑shoulders, against a muted velvet backdrop draped with intricate Victorian wallpaper. Keep the aspect ratio 3:4 to emphasize elegance and formality.",
-      "status": "published",
-      "message_id": 1310
-    },
-    {
       "timestamp": "2026-10-03T11:12:52.277862+00:00",
       "content_type": "lightroom",
       "pillar": "experimental_trend",
@@ -3159,6 +3150,15 @@
       "tip": null,
       "photo_message_id": 1773,
       "document_message_id": 1774
+    },
+    {
+      "timestamp": "2026-12-19T11:35:05.688991+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "medieval knight armor photorealistic portrait",
+      "title": "Knight's Glorious Armor ⚔️",
+      "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic portrait of a medieval knight in full plate armor, reflecting a polished steel surface with subtle etchings. Use dramatic backlit chiaroscuro with a soft rim glow to accentuate the armor's contours. Capture from a slight low angle, 35mm lens equivalent, 1/100s shutter, ISO 100, f/1.8 for shallow depth-of-field. Include a subtle bokeh halo of distant battlefield mist. Maintain a 3:4 aspect ratio, centered composition, with a slight tilt to emphasize the knight's visor. Add fine texture details and slight lens flare for cinematic realism.",
+      "status": "published",
+      "message_id": 1775
     }
   ],
   "style_counts": {
@@ -3182,22 +3182,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-25T23:24:30.459160+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 141,
-        "lightroom": 144,
-        "ai_news": 82
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 40,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-26T01:59:13.749919+00:00",
       "member_count": 2903,
@@ -4621,6 +4605,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-19T11:35:05.854729+00:00",
+      "member_count": 2893,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 173,
+        "lightroom": 178,
+        "ai_news": 105
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4653,7 +4653,7 @@
     "playful bubblegum bubble shot with crimson backdrop and flash": 6,
     "Hugging Face": 9,
     "Disney Pixar 3D stylized character": 6,
-    "medieval knight armor photorealistic portrait": 3,
+    "medieval knight armor photorealistic portrait": 4,
     "MIT Tech Review AI": 5,
     "samurai warrior traditional armor": 6,
     "tropical vacation candid smartphone photo": 7,
@@ -4769,7 +4769,7 @@
     "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 172,
+    "ai_image_prompt": 173,
     "lightroom": 178,
     "ai_news": 105
   }
