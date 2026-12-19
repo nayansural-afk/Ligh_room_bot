@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-03T11:12:52.277862+00:00",
-      "content_type": "lightroom",
-      "pillar": "experimental_trend",
-      "style": "cool blue hour cityscape",
-      "preset_name": "Quiet Glow",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1311,
-      "document_message_id": 1312
-    },
-    {
       "timestamp": "2026-10-03T15:05:57.472660+00:00",
       "content_type": "ai_news",
       "theme": "The Verge AI",
@@ -3159,6 +3146,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render a photorealistic portrait of a medieval knight in full plate armor, reflecting a polished steel surface with subtle etchings. Use dramatic backlit chiaroscuro with a soft rim glow to accentuate the armor's contours. Capture from a slight low angle, 35mm lens equivalent, 1/100s shutter, ISO 100, f/1.8 for shallow depth-of-field. Include a subtle bokeh halo of distant battlefield mist. Maintain a 3:4 aspect ratio, centered composition, with a slight tilt to emphasize the knight's visor. Add fine texture details and slight lens flare for cinematic realism.",
       "status": "published",
       "message_id": 1775
+    },
+    {
+      "timestamp": "2026-12-19T15:45:08.462583+00:00",
+      "content_type": "ai_news",
+      "theme": "The Verge AI",
+      "title": "🤖 The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "status": "published",
+      "message_id": 1776
     }
   ],
   "style_counts": {
@@ -3182,22 +3178,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-26T01:59:13.749919+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 141,
-        "lightroom": 145,
-        "ai_news": 82
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 41,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-26T16:30:19.612023+00:00",
       "member_count": 2903,
@@ -4621,6 +4601,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-19T15:45:08.699648+00:00",
+      "member_count": 2895,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 173,
+        "lightroom": 178,
+        "ai_news": 106
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4632,7 +4628,7 @@
     "TechCrunch AI": 60,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
-    "The Verge AI": 27,
+    "The Verge AI": 28,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 7,
     "rockstar stage performance dramatic lights": 6,
@@ -4766,11 +4762,12 @@
     "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
   ],
   "content_type_counts": {
     "ai_image_prompt": 173,
     "lightroom": 178,
-    "ai_news": 105
+    "ai_news": 106
   }
 }
