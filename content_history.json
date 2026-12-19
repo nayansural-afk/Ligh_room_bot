@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-03T15:05:57.472660+00:00",
-      "content_type": "ai_news",
-      "theme": "The Verge AI",
-      "title": "🤖 AI Emails Are Killing Conversations, Says Splice CEO",
-      "link": "https://www.theverge.com/entertainment/1004162/splice-ceo-kakul-srivastava-ai-interview",
-      "status": "published",
-      "message_id": 1313
-    },
-    {
       "timestamp": "2026-10-03T18:25:26.523658+00:00",
       "content_type": "ai_image_prompt",
       "theme": "rockstar stage performance dramatic lights",
@@ -3155,6 +3146,15 @@
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "status": "published",
       "message_id": 1776
+    },
+    {
+      "timestamp": "2026-12-19T18:58:05.062076+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "rockstar stage performance dramatic lights",
+      "title": "Stellar Stage 🎸",
+      "ai_prompt": "Stellar Stage 🎸\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Create a hyper‑realistic, high‑detail rockstar stage performance shot. The scene is bathed in dramatic, neon blue and violet stage lights, with a glowing rim light around the performer and a",
+      "status": "published",
+      "message_id": 1777
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-26T16:30:19.612023+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 141,
-        "lightroom": 146,
-        "ai_news": 82
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 42,
-        "before_after": 54,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-26T20:03:16.878647+00:00",
       "member_count": 2903,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-19T18:58:05.296956+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 174,
+        "lightroom": 178,
+        "ai_news": 106
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4631,7 +4631,7 @@
     "The Verge AI": 28,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 7,
-    "rockstar stage performance dramatic lights": 6,
+    "rockstar stage performance dramatic lights": 7,
     "modern high-fashion magazine cover": 7,
     "half-face extreme close-up with hard flash and film grain": 5,
     "black and white film noir detective": 5,
@@ -4766,7 +4766,7 @@
     "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 173,
+    "ai_image_prompt": 174,
     "lightroom": 178,
     "ai_news": 106
   }
