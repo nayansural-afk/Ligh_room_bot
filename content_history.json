@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-04T11:52:34.262701+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "80s retro film look candid",
-      "title": "Retro Candid 🎬",
-      "ai_prompt": "Retro Candid 🎬\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Capture the subject in a candid 80s retro film scene: a dimly lit street corner at night with flickering neon signs, rain-soaked asphalt reflecting neon pink and blue hues. Use a 35mm lens simulation at f/1.8, shallow depth of field, soft bokeh",
-      "status": "published",
-      "message_id": 1316
-    },
-    {
       "timestamp": "2026-10-04T15:43:07.660848+00:00",
       "content_type": "lightroom",
       "pillar": "quick_tip",
@@ -3155,6 +3146,15 @@
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "status": "published",
       "message_id": 1779
+    },
+    {
+      "timestamp": "2026-12-20T16:00:54.735247+00:00",
+      "content_type": "ai_news",
+      "theme": "The Verge AI",
+      "title": "🤖 OpenAI claims to have solved another prestigious Millennium Prize problem in mat",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "status": "published",
+      "message_id": 1780
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-27T01:59:10.894869+00:00",
-      "member_count": 2901,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 143,
-        "lightroom": 147,
-        "ai_news": 82
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 42,
-        "before_after": 55,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-27T16:15:59.583386+00:00",
       "member_count": 2902,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-20T16:00:54.951704+00:00",
+      "member_count": 2895,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 175,
+        "lightroom": 178,
+        "ai_news": 108
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4628,7 +4628,7 @@
     "TechCrunch AI": 61,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
-    "The Verge AI": 28,
+    "The Verge AI": 29,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 7,
     "rockstar stage performance dramatic lights": 7,
@@ -4764,11 +4764,12 @@
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
   ],
   "content_type_counts": {
     "ai_image_prompt": 175,
     "lightroom": 178,
-    "ai_news": 107
+    "ai_news": 108
   }
 }
