@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-04T15:43:07.660848+00:00",
-      "content_type": "lightroom",
-      "pillar": "quick_tip",
-      "style": "vintage polaroid faded look",
-      "preset_name": "Noir Edge",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": "Add a subtle vignette",
-      "photo_message_id": 1317,
-      "document_message_id": 1318
-    },
-    {
       "timestamp": "2026-10-04T18:27:29.720246+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3155,10 +3142,23 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "status": "published",
       "message_id": 1780
+    },
+    {
+      "timestamp": "2026-12-20T18:57:43.147435+00:00",
+      "content_type": "lightroom",
+      "pillar": "before_after",
+      "style": "bright minimal with neutral tones",
+      "preset_name": "Film Dust",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1781,
+      "document_message_id": 1782
     }
   ],
   "style_counts": {
-    "bright minimal with neutral tones": 14,
+    "bright minimal with neutral tones": 15,
     "soft pastel tones for portraits": 12,
     "golden hour sunset with rich saturation": 13,
     "high-key fashion with soft contrast": 16,
@@ -3173,27 +3173,11 @@
   },
   "pillar_counts": {
     "preset_of_the_day": 48,
-    "before_after": 70,
+    "before_after": 71,
     "experimental_trend": 26,
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-27T16:15:59.583386+00:00",
-      "member_count": 2902,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 143,
-        "lightroom": 148,
-        "ai_news": 82
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 55,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-27T19:51:23.380443+00:00",
       "member_count": 2902,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-20T18:57:43.334961+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 175,
+        "lightroom": 179,
+        "ai_news": 108
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 71,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4769,7 +4769,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 175,
-    "lightroom": 178,
+    "lightroom": 179,
     "ai_news": 108
   }
 }
