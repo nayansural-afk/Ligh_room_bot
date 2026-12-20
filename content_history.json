@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-03T21:53:35.865394+00:00",
-      "content_type": "ai_news",
-      "theme": "TechCrunch AI",
-      "title": "🤖 Amazon responds to data center backlash, says it no longer uses NDAs",
-      "link": "https://techcrunch.com/2026/10/03/amazon-responds-to-data-center-backlash-says-it-no-longer-uses-ndas/",
-      "status": "published",
-      "message_id": 1315
-    },
-    {
       "timestamp": "2026-10-04T11:52:34.262701+00:00",
       "content_type": "ai_image_prompt",
       "theme": "80s retro film look candid",
@@ -3155,6 +3146,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, fantasy mage glowing magic portrait, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
       "status": "published",
       "message_id": 1778
+    },
+    {
+      "timestamp": "2026-12-20T11:43:09.199241+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "status": "published",
+      "message_id": 1779
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-26T23:24:22.820144+00:00",
-      "member_count": 2902,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 142,
-        "lightroom": 147,
-        "ai_news": 82
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 42,
-        "before_after": 55,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-27T01:59:10.894869+00:00",
       "member_count": 2901,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-20T11:43:09.366294+00:00",
+      "member_count": 2894,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 175,
+        "lightroom": 178,
+        "ai_news": 107
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 70,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4625,7 +4625,7 @@
     "80s retro film look candid": 7,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 60,
+    "TechCrunch AI": 61,
     "ancient Egyptian pharaoh / queen gold and linen": 5,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 28,
@@ -4763,11 +4763,12 @@
     "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 175,
     "lightroom": 178,
-    "ai_news": 106
+    "ai_news": 107
   }
 }
