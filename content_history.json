@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-05T21:43:21.337195+00:00",
-      "content_type": "lightroom",
-      "pillar": "experimental_trend",
-      "style": "warm cinematic with high contrast",
-      "preset_name": "Warm Cinematic Glow",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1323,
-      "document_message_id": 1324
-    },
-    {
       "timestamp": "2026-10-06T00:27:34.962980+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3159,6 +3146,15 @@
       "tip": null,
       "photo_message_id": 1786,
       "document_message_id": 1787
+    },
+    {
+      "timestamp": "2026-12-21T22:18:05.295556+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "ancient Egyptian pharaoh / queen gold and linen",
+      "title": "Ancient Egyptian Pharaoh / Queen Gold And Linen",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, ancient Egyptian pharaoh / queen gold and linen, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1788
     }
   ],
   "style_counts": {
@@ -3182,22 +3178,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-28T15:09:20.570283+00:00",
-      "member_count": 2902,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 145,
-        "lightroom": 148,
-        "ai_news": 84
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 55,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-28T18:45:24.808391+00:00",
       "member_count": 2901,
@@ -4621,6 +4601,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-21T22:18:05.501322+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 177,
+        "lightroom": 181,
+        "ai_news": 108
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 48,
+        "before_after": 73,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4630,7 +4626,7 @@
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
     "TechCrunch AI": 61,
-    "ancient Egyptian pharaoh / queen gold and linen": 5,
+    "ancient Egyptian pharaoh / queen gold and linen": 6,
     "sports athlete action sweat and intensity": 8,
     "The Verge AI": 29,
     "Studio Ghibli anime version of the person": 5,
@@ -4772,7 +4768,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 176,
+    "ai_image_prompt": 177,
     "lightroom": 181,
     "ai_news": 108
   }
