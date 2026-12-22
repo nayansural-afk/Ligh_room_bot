@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-06T19:54:01.577328+00:00",
-      "content_type": "ai_image_prompt",
-      "theme": "cinematic low-angle outdoor portrait with wildflowers and sky",
-      "title": "Wildflower Lens 🌸",
-      "ai_prompt": "Wildflower Lens 🌸\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Create a photorealistic low‑angle cinematic portrait of a young woman standing amid a field of tall, vibrant wildflowers with the sky swirling in pastel clouds above. Use a shallow depth of field with a 35mm lens simulation, soft golden hour back‑lighting that highlights the subject’s silhouette, and a subtle rim light to separate her from the flora. Capture the scene from a ground",
-      "status": "published",
-      "message_id": 1329
-    },
-    {
       "timestamp": "2026-10-06T22:49:50.132630+00:00",
       "content_type": "lightroom",
       "pillar": "before_after",
@@ -3159,6 +3150,19 @@
       "ai_prompt": "Eternal Elegance 🎨\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render in the style of a 19th‑century oil painting for a museum portrait, with rich, textured brushstrokes and a subtle varnish glaze that catches light. Use warm golden hour illumination from the left, creating soft shadows that define the jawline and cheekbones, with a slight chiaroscuro effect. Capture the scene with a 50 mm focal length,",
       "status": "published",
       "message_id": 1793
+    },
+    {
+      "timestamp": "2026-12-22T20:37:45.255504+00:00",
+      "content_type": "lightroom",
+      "pillar": "experimental_trend",
+      "style": "cool blue hour cityscape",
+      "preset_name": "Blue Hour Glow",
+      "status": "published",
+      "has_before_after": true,
+      "format": "single_collage",
+      "tip": null,
+      "photo_message_id": 1794,
+      "document_message_id": 1795
     }
   ],
   "style_counts": {
@@ -3168,7 +3172,7 @@
     "high-key fashion with soft contrast": 17,
     "vintage polaroid faded look": 17,
     "dark street style with subtle green tint": 17,
-    "cool blue hour cityscape": 13,
+    "cool blue hour cityscape": 14,
     "analog film look with controlled grain and fade": 17,
     "lush green nature tones for landscapes": 14,
     "dramatic black and white with heavy contrast": 15,
@@ -3178,26 +3182,10 @@
   "pillar_counts": {
     "preset_of_the_day": 49,
     "before_after": 74,
-    "experimental_trend": 26,
+    "experimental_trend": 27,
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-29T15:12:14.879344+00:00",
-      "member_count": 2902,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 146,
-        "lightroom": 150,
-        "ai_news": 85
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 57,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-29T19:05:00.960945+00:00",
       "member_count": 2903,
@@ -4621,6 +4609,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-22T20:37:45.411906+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 178,
+        "lightroom": 184,
+        "ai_news": 108
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 49,
+        "before_after": 74,
+        "experimental_trend": 27,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4773,7 +4777,7 @@
   ],
   "content_type_counts": {
     "ai_image_prompt": 178,
-    "lightroom": 183,
+    "lightroom": 184,
     "ai_news": 108
   }
 }
