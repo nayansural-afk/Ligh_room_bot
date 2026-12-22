@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-06T17:06:32.577998+00:00",
-      "content_type": "ai_news",
-      "theme": "TechCrunch AI",
-      "title": "🚀 Mirror Particle: New AI World Model for Human Behavior",
-      "link": "https://techcrunch.com/2026/10/06/mirror-particle-is-building-a-world-model-of-human-behavior/",
-      "status": "published",
-      "message_id": 1328
-    },
-    {
       "timestamp": "2026-10-06T19:54:01.577328+00:00",
       "content_type": "ai_image_prompt",
       "theme": "cinematic low-angle outdoor portrait with wildflowers and sky",
@@ -3159,6 +3150,15 @@
       "tip": null,
       "photo_message_id": 1791,
       "document_message_id": 1792
+    },
+    {
+      "timestamp": "2026-12-22T17:54:24.446110+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "oil painting classical museum portrait style",
+      "title": "Eternal Elegance 🎨",
+      "ai_prompt": "Eternal Elegance 🎨\n\nDo not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Render in the style of a 19th‑century oil painting for a museum portrait, with rich, textured brushstrokes and a subtle varnish glaze that catches light. Use warm golden hour illumination from the left, creating soft shadows that define the jawline and cheekbones, with a slight chiaroscuro effect. Capture the scene with a 50 mm focal length,",
+      "status": "published",
+      "message_id": 1793
     }
   ],
   "style_counts": {
@@ -3182,22 +3182,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-29T00:08:26.659249+00:00",
-      "member_count": 2901,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 146,
-        "lightroom": 149,
-        "ai_news": 85
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 56,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-29T15:12:14.879344+00:00",
       "member_count": 2902,
@@ -4621,6 +4605,22 @@
         "experimental_trend": 26,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-22T17:54:24.713411+00:00",
+      "member_count": 2895,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 178,
+        "lightroom": 183,
+        "ai_news": 108
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 49,
+        "before_after": 74,
+        "experimental_trend": 26,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4659,7 +4659,7 @@
     "tropical vacation candid smartphone photo": 7,
     "steampunk inventor workshop": 5,
     "fantasy mage glowing magic portrait": 6,
-    "oil painting classical museum portrait style": 5
+    "oil painting classical museum portrait style": 6
   },
   "used_news_links": [
     "https://techcrunch.com/2026/08/23/whos-behind-the-new-stealth-model-ox-alpha/",
@@ -4772,7 +4772,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 177,
+    "ai_image_prompt": 178,
     "lightroom": 183,
     "ai_news": 108
   }
