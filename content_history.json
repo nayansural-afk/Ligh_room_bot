@@ -1,19 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-06T22:49:50.132630+00:00",
-      "content_type": "lightroom",
-      "pillar": "before_after",
-      "style": "analog film look with controlled grain and fade",
-      "preset_name": "Soft Haze",
-      "status": "published",
-      "has_before_after": true,
-      "format": "single_collage",
-      "tip": null,
-      "photo_message_id": 1330,
-      "document_message_id": 1331
-    },
-    {
       "timestamp": "2026-10-07T12:46:54.256303+00:00",
       "content_type": "ai_news",
       "theme": "Hugging Face",
@@ -3163,6 +3150,15 @@
       "tip": null,
       "photo_message_id": 1794,
       "document_message_id": 1795
+    },
+    {
+      "timestamp": "2026-12-22T23:37:00.321231+00:00",
+      "content_type": "ai_news",
+      "theme": "The Verge AI",
+      "title": "🤖 Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "status": "published",
+      "message_id": 1796
     }
   ],
   "style_counts": {
@@ -3186,22 +3182,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-29T19:05:00.960945+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 146,
-        "lightroom": 150,
-        "ai_news": 86
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 57,
-        "experimental_trend": 20,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-29T21:58:10.417029+00:00",
       "member_count": 2903,
@@ -4625,6 +4605,22 @@
         "experimental_trend": 27,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-22T23:37:00.484969+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 178,
+        "lightroom": 184,
+        "ai_news": 109
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 49,
+        "before_after": 74,
+        "experimental_trend": 27,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4636,7 +4632,7 @@
     "TechCrunch AI": 61,
     "ancient Egyptian pharaoh / queen gold and linen": 6,
     "sports athlete action sweat and intensity": 8,
-    "The Verge AI": 29,
+    "The Verge AI": 30,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 7,
     "rockstar stage performance dramatic lights": 7,
@@ -4773,11 +4769,12 @@
     "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
   ],
   "content_type_counts": {
     "ai_image_prompt": 178,
     "lightroom": 184,
-    "ai_news": 108
+    "ai_news": 109
   }
 }
