@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-07T12:46:54.256303+00:00",
-      "content_type": "ai_news",
-      "theme": "Hugging Face",
-      "title": "🚀 Nemotron Wins Gold at IOI & IMO",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026",
-      "status": "published",
-      "message_id": 1332
-    },
-    {
       "timestamp": "2026-10-07T17:43:45.425589+00:00",
       "content_type": "lightroom",
       "pillar": "preset_of_the_day",
@@ -3159,6 +3150,15 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "status": "published",
       "message_id": 1796
+    },
+    {
+      "timestamp": "2026-12-23T13:12:42.962761+00:00",
+      "content_type": "ai_image_prompt",
+      "theme": "sports athlete action sweat and intensity",
+      "title": "Sports Athlete Action Sweat And Intensity",
+      "ai_prompt": "Do not change the face. Keep exact facial features and identity from the reference photo. Photorealistic portrait, sports athlete action sweat and intensity, natural skin texture, detailed lighting, shallow depth of field, 85mm lens, cinematic color grade, 9:16 vertical.",
+      "status": "published",
+      "message_id": 1797
     }
   ],
   "style_counts": {
@@ -3182,22 +3182,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-29T21:58:10.417029+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 146,
-        "lightroom": 151,
-        "ai_news": 86
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 57,
-        "experimental_trend": 21,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-30T00:56:45.222765+00:00",
       "member_count": 2903,
@@ -4621,6 +4605,22 @@
         "experimental_trend": 27,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-23T13:12:43.096117+00:00",
+      "member_count": 2896,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 179,
+        "lightroom": 184,
+        "ai_news": 109
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 49,
+        "before_after": 74,
+        "experimental_trend": 27,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4631,7 +4631,7 @@
     "astronaut space suit helmet open": 7,
     "TechCrunch AI": 61,
     "ancient Egyptian pharaoh / queen gold and linen": 6,
-    "sports athlete action sweat and intensity": 8,
+    "sports athlete action sweat and intensity": 9,
     "The Verge AI": 30,
     "Studio Ghibli anime version of the person": 5,
     "cinematic low-angle outdoor portrait with wildflowers and sky": 7,
@@ -4773,7 +4773,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
   ],
   "content_type_counts": {
-    "ai_image_prompt": 178,
+    "ai_image_prompt": 179,
     "lightroom": 184,
     "ai_news": 109
   }
