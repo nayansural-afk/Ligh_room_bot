@@ -1,15 +1,6 @@
 {
   "posts": [
     {
-      "timestamp": "2026-10-07T20:18:31.511238+00:00",
-      "content_type": "ai_news",
-      "theme": "The Verge AI",
-      "title": "🤖 ChatGPT Adds Interactive Visuals to Answers",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1007276/openai-chatgpt-intelligent-ui-gpt-6",
-      "status": "published",
-      "message_id": 1335
-    },
-    {
       "timestamp": "2026-10-07T23:22:40.233976+00:00",
       "content_type": "ai_image_prompt",
       "theme": "luxury fashion editorial on sport motorcycle studio shot",
@@ -3155,6 +3146,15 @@
       "ai_prompt": "Do not change the face. Keep exact facial features, identity, skin tone and proportions from the reference photo. Transform the image into a Disney Pixar 3D stylized character: vibrant, slightly exaggerated, smooth textures, large expressive eyes, subtle shading, glossy surface, gentle freckles, bright color palette. Render photorealistic with high detail, warm golden‑hour rim lighting, soft ambient glow, and a subtle sparkle aura. Capture a 35mm lens feel, shallow depth‑of‑field, focus tightly on the eyes, background softly blurred. Composition: close‑up head and shoulders, slightly off‑center, cinematic framing, 9:16 aspect ratio. The overall tone is joyful, lively, and full of Pixar charm, ready to pop on any feed.",
       "status": "published",
       "message_id": 1798
+    },
+    {
+      "timestamp": "2026-12-23T20:18:28.777099+00:00",
+      "content_type": "ai_news",
+      "theme": "TechCrunch AI",
+      "title": "🤖 Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "status": "published",
+      "message_id": 1799
     }
   ],
   "style_counts": {
@@ -3178,22 +3178,6 @@
     "quick_tip": 37
   },
   "analytics_snapshots": [
-    {
-      "timestamp": "2026-11-30T18:32:53.928287+00:00",
-      "member_count": 2903,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 147,
-        "lightroom": 152,
-        "ai_news": 86
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 58,
-        "experimental_trend": 21,
-        "quick_tip": 33
-      }
-    },
     {
       "timestamp": "2026-11-30T23:58:20.998070+00:00",
       "member_count": 2903,
@@ -4617,6 +4601,22 @@
         "experimental_trend": 27,
         "quick_tip": 37
       }
+    },
+    {
+      "timestamp": "2026-12-23T20:18:28.917821+00:00",
+      "member_count": 2897,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 180,
+        "lightroom": 184,
+        "ai_news": 110
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 49,
+        "before_after": 74,
+        "experimental_trend": 27,
+        "quick_tip": 37
+      }
     }
   ],
   "theme_counts": {
@@ -4625,7 +4625,7 @@
     "80s retro film look candid": 8,
     "royal Victorian era formal portrait": 6,
     "astronaut space suit helmet open": 7,
-    "TechCrunch AI": 61,
+    "TechCrunch AI": 62,
     "ancient Egyptian pharaoh / queen gold and linen": 6,
     "sports athlete action sweat and intensity": 9,
     "The Verge AI": 30,
@@ -4766,11 +4766,12 @@
     "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
   ],
   "content_type_counts": {
     "ai_image_prompt": 180,
     "lightroom": 184,
-    "ai_news": 109
+    "ai_news": 110
   }
 }
