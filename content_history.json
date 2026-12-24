@@ -3179,22 +3179,6 @@
   },
   "analytics_snapshots": [
     {
-      "timestamp": "2026-12-02T01:25:28.152598+00:00",
-      "member_count": 2899,
-      "total_posts_recorded": 300,
-      "content_type_counts": {
-        "ai_image_prompt": 151,
-        "lightroom": 152,
-        "ai_news": 86
-      },
-      "pillar_counts": {
-        "preset_of_the_day": 43,
-        "before_after": 58,
-        "experimental_trend": 21,
-        "quick_tip": 33
-      }
-    },
-    {
       "timestamp": "2026-12-02T08:38:53.600046+00:00",
       "member_count": 2899,
       "total_posts_recorded": 300,
@@ -4604,6 +4588,22 @@
     },
     {
       "timestamp": "2026-12-24T17:36:31.600876+00:00",
+      "member_count": 2897,
+      "total_posts_recorded": 300,
+      "content_type_counts": {
+        "ai_image_prompt": 181,
+        "lightroom": 185,
+        "ai_news": 110
+      },
+      "pillar_counts": {
+        "preset_of_the_day": 49,
+        "before_after": 74,
+        "experimental_trend": 27,
+        "quick_tip": 38
+      }
+    },
+    {
+      "timestamp": "2026-12-24T20:22:18.234277+00:00",
       "member_count": 2897,
       "total_posts_recorded": 300,
       "content_type_counts": {
